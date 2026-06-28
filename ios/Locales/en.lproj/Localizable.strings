@@ -1,0 +1,51 @@
+/* 
+  Localizable.strings
+  Antro
+
+  Created by Antro on 18/01/25.
+  
+*/
+"AppName" = "Antro";
+"Active" = "active";
+"ErrorMessage" = "Internal server error!";
+"SplashLabel" = "Your Identity assistance";
+"Skip" = "Skip";
+"GetStarted" = "Get Started";
+"ChooseLanguage" = "Choose Your Language";
+"LanguageUpdateInfo" = "You can update your language in app settings later.";
+"Confirm" = "Confirm";
+"DescriptionPassword" = "Please enter your password to log in.";
+"PasswordNotEnabled" = "Password is not Enabled";
+"Login" = "Login";
+"HeaderTitle" = "Join Us Today";
+"Subtitle" = "Unlock a World of Connections";
+"Email" = "Username / Email / Phone";
+"Signup" = "Sign Up";
+"EmailPlaceHolder" = "Enter your Email / Phone";
+"PasswordPlaceHolder" = "Enter your password";
+"Manage" = "Manage Accounts";
+"Password" = "Password";
+"ForgotUsernameTitle" = "Forgot Username?";
+"ForgotPasswordTitle" = "Forgot Password?";
+"SendOTP" = "Verify OTP";
+"InvalidOTP" = "Invalid OTP!!!";
+"Verified" = "Verified";
+"OTPMobile" = "Enter the OTP";
+"Resend" = "Resend";
+"Continue" = "Continue";
+"Home" = "Home";
+"Search" = "Search";
+"Explore" = "Explore";
+"Menu" = "Menu";
+"Connect" = "Connect";
+"QRCodeSave" = "Tap to save QR code in your phone";
+"CompleteProfile" = "Provide the below details to complete your profile.";
+"Submit" = "Submit";
+"Address" = "Address";
+"City" = "City";
+"Country" = "Country";
+"Postal" = "Postal Code";
+"About" = "About";
+"Logout" = "Log Out";
+"Attention" = "Attention!!!";
+"PermissionLabel" = "Checking Camera Permission!";

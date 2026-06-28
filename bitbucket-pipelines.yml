@@ -1,0 +1,191 @@
+image: node:18 # Base image for Node.js 18
+
+pipelines:
+  default:
+    - step:
+        name: Install Dependencies and Java
+        caches:
+          - node
+          - yarn
+          - android-sdk-cache
+          - ndk-cache
+          - ios-pods-cache
+        script:
+          # Install Java (default JDK)
+          - apt-get update && apt-get install -y default-jdk unzip wget curl
+          # Set JAVA_HOME dynamically
+          - export JAVA_HOME=$(dirname $(dirname $(readlink -f $(which java))))
+          - export PATH="$JAVA_HOME/bin:$PATH"
+          - echo "JAVA_HOME is set to $JAVA_HOME"
+          - java -version # Verify Java installation
+
+          # Configure Android SDK and accept licenses
+          - export ANDROID_HOME="$HOME/android-sdk"
+          - mkdir -p $ANDROID_HOME
+          - if [ ! -d "$ANDROID_HOME/cmdline-tools/tools" ]; then
+              wget https://dl.google.com/android/repository/commandlinetools-linux-8092744_latest.zip -O cmdline-tools.zip &&
+              unzip cmdline-tools.zip -d $ANDROID_HOME/cmdline-tools &&
+              mv $ANDROID_HOME/cmdline-tools/cmdline-tools $ANDROID_HOME/cmdline-tools/tools;
+            fi
+          - export PATH="$ANDROID_HOME/cmdline-tools/tools/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+
+          # Accept licenses and install SDK components
+          - yes | sdkmanager --licenses
+          - sdkmanager "platform-tools" "platforms;android-33" "build-tools;33.0.0" "ndk;26.1.10909125"
+
+          # Cache local.properties file
+          - echo "sdk.dir=$ANDROID_HOME" > android/local.properties
+
+          # Gradle Wrapper Setup (Download with extended timeout)
+          - mkdir -p $HOME/.gradle/wrapper/dists
+          - GRADLE_URL="https://services.gradle.org/distributions/gradle-8.2-bin.zip"
+          - GRADLE_DIST="$HOME/.gradle/wrapper/dists/gradle-8.2-bin.zip"
+          - if [ ! -f "$GRADLE_DIST" ]; then
+              curl --connect-timeout 30 --retry 5 --retry-delay 5 -o "$GRADLE_DIST" "$GRADLE_URL";
+            fi
+          - unzip -o $GRADLE_DIST -d $HOME/.gradle/wrapper/dists
+
+          # Install dependencies for Node.js and iOS
+          - npm install --legacy-peer-deps
+          - cd ios && pod install --repo-update || true # Install CocoaPods dependencies for iOS
+          - cd ..
+
+    - step:
+        name: Skip Tests
+        script:
+          - echo "Skipping tests as they are not implemented yet."
+
+    - step:
+        name: Build Android Debug
+        caches:
+          - node
+          - yarn
+          - android-sdk-cache
+          - ndk-cache
+        script:
+          # Set environment variables
+          - export JAVA_HOME=$(dirname $(dirname $(readlink -f $(which java))))
+          - export PATH="$JAVA_HOME/bin:$PATH"
+          - export ANDROID_HOME="$HOME/android-sdk"
+          - export PATH="$ANDROID_HOME/cmdline-tools/tools/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+
+          # Set Gradle memory options
+          - export GRADLE_OPTS="-Xmx2g"
+          - cd android
+          - ./gradlew assembleDebug --no-daemon --stacktrace --info --debug
+
+  branches:
+    Dev:
+      - step:
+          name: Build Android (Dev)
+          caches:
+            - node
+            - yarn
+            - android-sdk-cache
+            - ndk-cache
+          script:
+            # Install Java
+            - apt-get update && apt-get install -y default-jdk
+            - export JAVA_HOME=$(dirname $(dirname $(readlink -f $(which java))))
+            - export PATH="$JAVA_HOME/bin:$PATH"
+            - export ANDROID_HOME="$HOME/android-sdk"
+            - export PATH="$ANDROID_HOME/cmdline-tools/tools/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+            - echo "sdk.dir=$ANDROID_HOME" > android/local.properties
+            - sdkmanager --licenses
+            - npm install --legacy-peer-deps
+            - cd android
+            - ./gradlew assembleDebug --no-daemon --stacktrace --info
+
+      - step:
+          name: Build iOS (Dev)
+          caches:
+            - node
+            - ios-pods-cache
+          script:
+            - npm install --legacy-peer-deps
+            - cd ios && pod install --repo-update || true
+            - npm run build:ios
+
+      - step:
+          name: Build Web (Dev)
+          caches:
+            - node
+            - yarn
+          script:
+            - npm install --legacy-peer-deps
+            - npm run build:web
+
+    api_changes:
+      - step:
+          name: Build Android (API Changes)
+          caches:
+            - node
+            - yarn
+            - android-sdk-cache
+            - ndk-cache
+          script:
+            # Install Java
+            - apt-get update && apt-get install -y default-jdk
+            - export JAVA_HOME=$(dirname $(dirname $(readlink -f $(which java))))
+            - export PATH="$JAVA_HOME/bin:$PATH"
+            - export ANDROID_HOME="$HOME/android-sdk"
+            - export PATH="$ANDROID_HOME/cmdline-tools/tools/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+            - echo "sdk.dir=$ANDROID_HOME" > android/local.properties
+            - sdkmanager --licenses
+            - npm install --legacy-peer-deps
+            - cd android
+            - ./gradlew assembleDebug --no-daemon --stacktrace --info
+
+      - step:
+          name: Build Web (API Changes)
+          caches:
+            - node
+            - yarn
+          script:
+            - npm install --legacy-peer-deps
+            - npm run build:web
+
+  pull-requests:
+    '**':
+      - step:
+          name: Install Dependencies for PR
+          caches:
+            - node
+            - yarn
+            - ios-pods-cache
+          script:
+            - npm install --legacy-peer-deps
+      - step:
+          name: Build Android (PR)
+          caches:
+            - node
+            - yarn
+            - android-sdk-cache
+            - ndk-cache
+          script:
+            # Install Java
+            - apt-get update && apt-get install -y default-jdk
+            - export JAVA_HOME=$(dirname $(dirname $(readlink -f $(which java))))
+            - export PATH="$JAVA_HOME/bin:$PATH"
+            - export ANDROID_HOME="$HOME/android-sdk"
+            - export PATH="$ANDROID_HOME/cmdline-tools/tools/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+            - echo "sdk.dir=$ANDROID_HOME" > android/local.properties
+            - sdkmanager --licenses
+            - cd android
+            - ./gradlew assembleRelease --no-daemon --stacktrace --info --debug
+      - step:
+          name: Build Web (PR)
+          caches:
+            - node
+            - yarn
+          script:
+            - npm install --legacy-peer-deps
+            - npm run build:web
+
+definitions:
+  caches:
+    node: node_modules
+    yarn: ~/.cache/yarn
+    android-sdk-cache: $HOME/android-sdk
+    ndk-cache: $HOME/android-sdk/ndk
+    ios-pods-cache: ios/Pods

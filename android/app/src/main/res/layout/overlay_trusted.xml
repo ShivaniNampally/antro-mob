@@ -1,0 +1,148 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardContainer"
+    android:layout_width="match_parent"
+    android:layout_height="250dp"
+    android:background="@drawable/card_bg"
+    android:elevation="12dp"
+    android:padding="10dp">
+
+    <!-- Close Button -->
+    <ImageView
+        android:id="@+id/close_button"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:backgroundTint="#E5E5E5"
+        android:contentDescription="Close"
+        android:src="@drawable/close" />
+
+    <!-- Profile Image -->
+    <RelativeLayout
+        android:id="@+id/profileImageContainer"
+        android:layout_width="75dp"
+        android:layout_height="75dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="12dp">
+
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/circle_shape"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_profile_placeholder" />
+
+        <ImageView
+            android:id="@+id/verifiedTick"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_alignEnd="@id/profileImage"
+            android:layout_alignBottom="@id/profileImage"
+            android:src="@drawable/verified" />
+    </RelativeLayout>
+
+    <!-- Name and Details -->
+    <LinearLayout
+        android:id="@+id/infoContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/profileImageContainer"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@id/profileImageContainer"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/callerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Suchismita Chatterjee"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/callerDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="New Delhi, India"
+            android:textColor="#E0E0E0"
+            android:textSize="13sp" />
+
+        <!-- Trust Score Badge -->
+        <LinearLayout
+            android:id="@+id/trustScoreLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@color/trust_green"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp">
+
+            <TextView
+                android:id="@+id/trustScore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TRUSTED SCORE: 95 (HIGHLY TRUSTED)"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Phone Info -->
+    <TextView
+        android:id="@+id/lastCall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/profileImageContainer"
+        android:layout_marginTop="16dp"
+        android:text="Last call 0 min ago"
+        android:textColor="#D8D8D8"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/phoneNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lastCall"
+        android:layout_marginTop="2dp"
+        android:text="+919290138526"
+        android:textColor="#C0C0C0"
+        android:textSize="13sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/brandingText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="powered by"
+            android:textColor="#A9A9A9"
+            android:textSize="11sp" />
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="-14dp"
+            android:src="@drawable/app_logo" />
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_marginBottom="8dp"
+        android:src="@drawable/authentic_caller_logo" />
+</RelativeLayout>

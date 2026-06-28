@@ -1,0 +1,302 @@
+import { StyleSheet } from "react-native";
+import { appColor } from "../../constants/colors";
+import { normalize } from "../../utils/normalize";
+import Fonts from "../../constants/fonts";
+
+export const styles = StyleSheet.create({
+  subContainer: {
+    flex: 1,
+    paddingHorizontal: normalize(16),
+    backgroundColor: appColor.bgColor,
+  },
+  container: {
+    flex: 1,
+  },
+  header: {
+    fontSize: normalize(20),
+    lineHeight: normalize(26),
+    fontFamily: Fonts.Bold,
+    color: appColor.black_light,
+    paddingVertical: normalize(18),
+  },
+  searchInput: {
+    backgroundColor: appColor.smoke_white,
+    borderRadius: normalize(50),
+    paddingHorizontal: normalize(15),
+    paddingVertical: normalize(10),
+    color: appColor.black,
+  },
+  inputWithIcon: {
+    paddingLeft: normalize(35),
+  },
+  searchIcon: {
+    bottom: normalize(32),
+    marginHorizontal: normalize(10),
+  },
+  tabBar: {
+    marginTop: normalize(10),
+    backgroundColor: appColor.bgColor,
+    elevation: normalize(0),
+  },
+  selectedTab: {
+    backgroundColor: appColor.primary,
+  },
+  selectedTabText: {
+    color: appColor.primary,
+    fontSize: normalize(12),
+    lineHeight: normalize(15),
+    fontFamily: Fonts.Bold,
+    width: normalize(100),
+    textAlign: "center",
+  },
+  messageList: {
+    flex: 1,
+  },
+  skeletonContainer: {
+    marginBottom: normalize(20),
+  },
+  profilesList: {
+    flexDirection: "row",
+    height: normalize(71),
+    alignItems: "center",
+  },
+  cardProfileImageSkeleton: {
+    width: normalize(60),
+    height: normalize(60),
+    borderRadius: normalize(30),
+    marginRight: normalize(10),
+  },
+  skeletonText: {
+    width: "70%",
+    height: normalize(20),
+    borderRadius: normalize(15),
+    marginBottom: normalize(15),
+  },
+  skeletonSubText: {
+    width: "50%",
+    height: normalize(15),
+    borderRadius: normalize(10),
+  },
+  messageItemContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingVertical: normalize(12),
+    borderBottomWidth: 0.5,
+    borderBottomColor: appColor.smoke_white,
+  },
+  profileImage: {
+    width: normalize(50),
+    height: normalize(50),
+    borderRadius: normalize(25),
+    marginRight: normalize(12),
+  },
+  messageContent: {
+    flex: 1,
+  },
+  messageHeader: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+  messageRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginTop: normalize(5),
+  },
+  unreadBadge: {
+    backgroundColor: appColor.primary,
+    borderRadius: normalize(15),
+    width: normalize(25),
+    height: normalize(25),
+    justifyContent: "center",
+    alignItems: "center",
+    marginLeft: normalize(10),
+  },
+  nameText: {
+    color: appColor.black_light,
+    fontSize: normalize(16),
+    lineHeight: normalize(24),
+    fontFamily: Fonts.Bold,
+    width: "70%",
+  },
+  timeText: {
+    color: appColor.iconGrey,
+    fontSize: normalize(13),
+    lineHeight: normalize(18),
+    fontFamily: Fonts.Bold,
+  },
+  messageText: {
+    color: appColor.secondaryLabel,
+    fontSize: normalize(12),
+    lineHeight: normalize(20),
+    fontFamily: Fonts.Medium,
+    maxWidth: "85%",
+  },
+  unreadText: {
+    color: appColor.white,
+    fontSize: normalize(12),
+    lineHeight: normalize(14),
+    fontFamily: Fonts.Bold,
+  },
+  eventCardContainer: {
+    backgroundColor: appColor.white,
+    borderRadius: normalize(15),
+    overflow: "hidden",
+    marginBottom: normalize(20),
+  },
+  eventImage: {
+    width: "100%",
+    height: normalize(170),
+    backgroundColor: appColor.grey,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  eventContentContainer: {
+    paddingHorizontal: normalize(15),
+    flexDirection: "row",
+  },
+  dateContainer: {
+    justifyContent: "center",
+    alignItems: "center",
+    height: normalize(50),
+    backgroundColor: appColor.white,
+    paddingHorizontal: normalize(20),
+    borderRadius: normalize(8),
+    shadowColor: appColor.black,
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 3.84,
+    elevation: normalize(5),
+    top: -30,
+  },
+  dateText: {
+    color: appColor.primary,
+    fontSize: normalize(20),
+    lineHeight: normalize(26),
+    fontFamily: Fonts.Bold,
+  },
+  monthText: {
+    color: appColor.greyText,
+    fontSize: normalize(14),
+    lineHeight: normalize(20),
+    fontFamily: Fonts.Bold,
+  },
+  eventDetails: {
+    marginLeft: normalize(20),
+    marginBottom: normalize(20),
+  },
+  eventTitle: {
+    color: appColor.greyText,
+    fontSize: normalize(18),
+    lineHeight: normalize(24),
+    fontFamily: Fonts.Bold,
+    paddingBottom: normalize(5),
+  },
+  eventDetailsText: {
+    color: appColor.greyText,
+    fontSize: normalize(14),
+    lineHeight: normalize(20),
+    fontFamily: Fonts.Bold,
+    paddingBottom: normalize(10),
+  },
+  timeContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+  },
+  clockIcon: {
+    marginRight: normalize(5),
+    tintColor: appColor.greyText,
+  },
+  eventTime: {
+    color: appColor.greyText,
+    fontSize: normalize(12),
+    lineHeight: normalize(18),
+    fontFamily: Fonts.SemiBold,
+  },
+  // Announcement item styles
+  announcementItemContainer: {
+    backgroundColor: "#FFF",
+    borderRadius: normalize(10),
+    marginBottom: normalize(20),
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 3.84,
+    elevation: normalize(5),
+  },
+  announcementImage: {
+    width: "100%",
+    height: normalize(170),
+    borderTopLeftRadius: normalize(10),
+    borderTopRightRadius: normalize(10),
+    marginBottom: normalize(10),
+  },
+  announcementContent: {
+    flexDirection: "column",
+    padding: normalize(12),
+  },
+  announcementTime: {
+    color: appColor.disableaGrey,
+    fontSize: normalize(12),
+    lineHeight: normalize(18),
+    fontFamily: Fonts.Medium,
+    marginBottom: normalize(5),
+  },
+  announcementTitle: {
+    color: appColor.greyText,
+    fontSize: normalize(20),
+    lineHeight: normalize(24),
+    fontFamily: Fonts.Medium,
+    marginBottom: normalize(5),
+    marginTop: normalize(5),
+  },
+  announcementDescription: {
+    color: appColor.greyText,
+    fontSize: normalize(14),
+    lineHeight: normalize(20),
+    fontFamily: Fonts.Medium,
+    marginBottom: normalize(10),
+  },
+  // Author section for announcements
+  authorInfo: {
+    flexDirection: "row",
+    alignItems: "center",
+  },
+  authorImage: {
+    width: normalize(30),
+    height: normalize(30),
+    borderRadius: normalize(15),
+    marginRight: normalize(8),
+  },
+  authorName: {
+    color: appColor.greyText,
+    fontSize: normalize(14),
+    lineHeight: normalize(20),
+    fontFamily: Fonts.Medium,
+  },
+  line: {
+    height: 0.5,
+    backgroundColor: appColor.darkGray,
+    marginTop: normalize(20),
+    paddingHorizontal: normalize(20),
+  },
+  emptyView: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    marginTop: "40%",
+  },
+  emptyLabel: {
+    fontSize: normalize(16),
+    fontFamily: Fonts.Medium,
+    lineHeight: normalize(26),
+    color: appColor.greyText,
+    textAlign: "center",
+  },
+  emptyImage: {
+    width: normalize(120),
+    height: normalize(120),
+    marginBottom: normalize(10),
+  },
+});

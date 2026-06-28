@@ -1,0 +1,106 @@
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :app
+Reading env from: .env
+
+> Configure project :expo
+
+Using expo modules
+  - [32mexpo-asset[0m (10.0.10)
+  - [32mexpo-av[0m (14.0.7)
+  - [32mexpo-barcode-scanner[0m (13.0.1)
+  - [32mexpo-camera[0m (15.0.16)
+  - [32mexpo-clipboard[0m (6.0.3)
+  - [32mexpo-constants[0m (16.0.2)
+  - [32mexpo-face-detector[0m (12.7.1)
+  - [32mexpo-file-system[0m (17.0.1)
+  - [32mexpo-font[0m (12.0.10)
+  - [32mexpo-image-loader[0m (4.7.0)
+  - [32mexpo-image-picker[0m (15.0.7)
+  - [32mexpo-keep-awake[0m (13.0.2)
+  - [32mexpo-modules-core[0m (1.12.26)
+
+
+> Configure project :notifee_react-native
+:notifee_react-native @notifee/react-native found at /Users/antro/Documents/antro-mob/node_modules/@notifee/react-native
+:notifee_react-native package.json found at /Users/antro/Documents/antro-mob/node_modules/@notifee/react-native/package.json
+:notifee_react-native:version set from package.json: 9.1.8 (9,1,8 - 9001008)
+:notifee_react-native:android.compileSdk using custom value: 34
+:notifee_react-native:android.targetSdk using custom value: 34
+:notifee_react-native:android.minSdk using custom value: 24
+:notifee_react-native:reactNativeAndroidDir /Users/antro/Documents/antro-mob/node_modules/react-native/android
+
+> Configure project :react-native-firebase_analytics
+:react-native-firebase_analytics package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/analytics/package.json
+:react-native-firebase_app package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/app/package.json
+:react-native-firebase_analytics:firebase.bom using default value: 33.1.2
+:react-native-firebase_analytics package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/analytics/package.json
+:react-native-firebase_analytics:version set from package.json: 21.12.0 (21,12,0 - 21012000)
+:react-native-firebase_analytics:android.compileSdk using custom value: 34
+:react-native-firebase_analytics:android.targetSdk using custom value: 34
+:react-native-firebase_analytics:android.minSdk using custom value: 24
+:react-native-firebase_analytics:reactNativeAndroidDir /Users/antro/Documents/antro-mob/node_modules/react-native/android
+
+> Configure project :react-native-firebase_app
+:react-native-firebase_app package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/app/package.json
+:react-native-firebase_app:firebase.bom using default value: 33.1.2
+:react-native-firebase_app:play.play-services-auth using default value: 21.2.0
+:react-native-firebase_app package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/app/package.json
+:react-native-firebase_app:version set from package.json: 20.5.0 (20,5,0 - 20005000)
+:react-native-firebase_app:android.compileSdk using custom value: 34
+:react-native-firebase_app:android.targetSdk using custom value: 34
+:react-native-firebase_app:android.minSdk using custom value: 24
+:react-native-firebase_app:reactNativeAndroidDir /Users/antro/Documents/antro-mob/node_modules/react-native/android
+
+> Configure project :react-native-firebase_dynamic-links
+:react-native-firebase_dynamic-links package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/dynamic-links/package.json
+:react-native-firebase_app package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/app/package.json
+:react-native-firebase_dynamic-links:firebase.bom using default value: 33.1.2
+:react-native-firebase_dynamic-links package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/dynamic-links/package.json
+:react-native-firebase_dynamic-links:version set from package.json: 20.5.0 (20,5,0 - 20005000)
+:react-native-firebase_dynamic-links:android.compileSdk using custom value: 34
+:react-native-firebase_dynamic-links:android.targetSdk using custom value: 34
+:react-native-firebase_dynamic-links:android.minSdk using custom value: 24
+:react-native-firebase_dynamic-links:reactNativeAndroidDir /Users/antro/Documents/antro-mob/node_modules/react-native/android
+
+> Configure project :react-native-firebase_messaging
+:react-native-firebase_messaging package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/messaging/package.json
+:react-native-firebase_app package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/app/package.json
+:react-native-firebase_messaging:firebase.bom using default value: 33.1.2
+:react-native-firebase_messaging package.json found at /Users/antro/Documents/antro-mob/node_modules/@react-native-firebase/messaging/package.json
+:react-native-firebase_messaging:version set from package.json: 21.12.0 (21,12,0 - 21012000)
+:react-native-firebase_messaging:android.compileSdk using custom value: 34
+:react-native-firebase_messaging:android.targetSdk using custom value: 34
+:react-native-firebase_messaging:android.minSdk using custom value: 24
+:react-native-firebase_messaging:reactNativeAndroidDir /Users/antro/Documents/antro-mob/node_modules/react-native/android
+
+> Configure project :react-native-reanimated
+Android gradle plugin: 8.2.1
+Gradle: 8.2
+
+> Task :dependencies
+
+------------------------------------------------------------
+Root project 'Antro'
+------------------------------------------------------------
+
+No configurations
+
+A web-based, searchable dependency report is available by adding the --scan option.
+ReactNativeFirebase WARNING: NPM package '@react-native-firebase/analytics' depends on '@react-native-firebase/app' v21.12.0 but found v20.5.0, this might cause build issues or runtime crashes.
+ReactNativeFirebase WARNING: NPM package '@react-native-firebase/messaging' depends on '@react-native-firebase/app' v21.12.0 but found v20.5.0, this might cause build issues or runtime crashes.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 15s
+6 actionable tasks: 2 executed, 4 up-to-date

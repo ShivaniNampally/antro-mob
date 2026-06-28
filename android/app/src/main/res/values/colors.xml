@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors -->
+    <color name="antro_blue">#2C72FF</color>
+    <color name="antro_purple">#6A00FF</color>
+    <color name="antro_gradient_start">#2C72FF</color>
+    <color name="antro_gradient_end">#6A00FF</color>
+
+    <!-- Trust Score -->
+    <color name="trust_green">#4CAF50</color>
+    <color name="trust_green_dark">#388E3C</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#D1D1D1</color>
+    <color name="text_tertiary">#AFAFAF</color>
+    <color name="text_dark">#1E1E1E</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_card_dark">#1F1F1F</color>
+    <color name="bg_white">#FFFFFF</color>
+    <color name="bg_verified_circle">#E0F2F1</color>
+
+    <!-- Button -->
+    <color name="btn_primary">#FFFFFF</color>
+    <color name="btn_text_primary">#1E1E1E</color>
+    <color name="btn_close_red">#FF3B30</color>
+
+    <!-- Divider and Border -->
+    <color name="divider_light">#E0E0E0</color>
+    <color name="border_grey">#BDBDBD</color>
+
+    <!-- Misc -->
+    <color name="transparent">#00000000</color>
+</resources>

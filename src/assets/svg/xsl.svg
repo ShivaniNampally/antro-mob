@@ -1,0 +1,19 @@
+<svg width="57" height="57" viewBox="0 0 57 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_4418_1336)">
+<rect x="5" y="4" width="45" height="45" rx="22.5" fill="white" shape-rendering="crispEdges"/>
+<rect x="4.71875" y="3.71875" width="45.5625" height="45.5625" rx="22.7812" stroke="#CCCCCC" stroke-opacity="0.6" stroke-width="0.5625" shape-rendering="crispEdges"/>
+<path d="M34.6408 16.632L33.1708 15H21.5944C20.7592 15 20.4364 15.6192 20.4364 16.1028V20.4588H22.06V16.9836C22.06 16.7988 22.216 16.6428 22.396 16.6428H30.6796C30.862 16.6428 30.9532 16.6752 30.9532 16.8252V22.6092H36.8488C37.0804 22.6092 37.1704 22.7292 37.1704 22.9044V37.0284C37.1704 37.3236 37.0504 37.368 36.8704 37.368H22.396C22.3067 37.3658 22.2218 37.3291 22.1591 37.2655C22.0964 37.2019 22.0609 37.1165 22.06 37.0272V35.736H20.4472V37.77C20.4256 38.49 20.8096 39 21.5944 39H37.672C38.512 39 38.7988 38.3916 38.7988 37.8372V21.2244L38.3788 20.7684L34.6408 16.632ZM32.6032 16.824L33.0676 17.3448L36.1828 20.7684L36.3544 20.976H33.1708C32.9308 20.976 32.7788 20.936 32.7148 20.856C32.6508 20.7776 32.6136 20.6524 32.6032 20.4804V16.824ZM31.2952 27.8004H36.7876V29.4012H31.294L31.2952 27.8004ZM31.2952 24.6012H36.7876V26.2008H31.294L31.2952 24.6012ZM31.2952 31.0008H36.7876V32.6016H31.294L31.2952 31.0008ZM17.2 21.7512V34.5516H29.758V21.7512H17.2ZM23.4796 29.196L22.7116 30.3696H23.4796V31.8H19.6192L22.42 27.588L19.9384 23.8008H22.012L23.4808 26.004L24.9484 23.8008H27.0208L24.5344 27.588L27.3388 31.8H25.1872L23.4796 29.196Z" fill="#16A93B"/>
+</g>
+<defs>
+<filter id="filter0_d_4418_1336" x="0.4375" y="0.4375" width="56.125" height="56.125" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="2"/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4418_1336"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4418_1336" result="shape"/>
+</filter>
+</defs>
+</svg>

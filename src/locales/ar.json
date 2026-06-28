@@ -1,0 +1,688 @@
+{
+  "Texts": {
+    "AppName": "أنترو",
+    "AppStates": {
+      "Active": "نشط"
+    },
+    "ComingSoon": {
+      "Title": "الميزة تحت الإنشاء",
+      "SubTitle": "ترقبوا! الميزات المثيرة قيد التنفيذ وسوف تكون متاحة قريباً.",
+      "Notify": "أخطِرني"
+    },
+    "PlatformBundleId": {
+      "bundle": "com.antro"
+    },
+    "Common": {
+      "Image": "https://antro-dev-backend.s3.ap-south-1.amazonaws.com/media/public/profile_bg_img.jpeg",
+      "Splash": "https://antro-dev-backend.s3.ap-south-1.amazonaws.com/assets/images/app_spashscreen/2.png",
+      "ErrorMessage": "خطأ في الخادم الداخلي!"
+    },
+    "Splash": {
+      "SplashLabel": "مساعدتك في هويتك"
+    },
+    "Intro": {
+      "Skip": "تخطي",
+      "GetStarted": "ابدأ الآن",
+      "ChooseLanguage": "اختر لغتك",
+      "LanguageUpdateInfo": "يمكنك تحديث لغتك في إعدادات التطبيق لاحقاً.",
+      "Confirm": "تأكيد"
+    },
+    "Session": {
+      "DescriptionPassword": "يرجى إدخال كلمة المرور الخاصة بك لتسجيل الدخول.",
+      "PasswordNotEnabled": "كلمة المرور غير مفعلة",
+      "PasscodeNotEnabled": "الرمز السري غير مفعل",
+      "FingerPrintNotEnabled": "بصمة الإصبع غير مفعّلة",
+      "Antro": "أنترو",
+      "Passcode": "أدخل الرمز السري",
+      "Password": "أدخل كلمة المرور",
+      "PinLabel": "رمز PIN مكون من 6 أرقام",
+      "Fingerprint": "بصمة الإصبع",
+      "Login": "تسجيل الدخول"
+    },
+    "Login": {
+      "HeaderTitle": "انضم إلينا اليوم",
+      "Subtitle": "افتح عالم من العلاقات",
+      "Email": "اسم المستخدم / البريد الإلكتروني / الهاتف",
+      "Signup": "التسجيل",
+      "OR": "أو",
+      "EmailPlaceHolder": "أدخل بريدك الإلكتروني / هاتفك",
+      "UserPlaceHolder": "أدخل اسم المستخدم/البريد الإلكتروني/الهاتف",
+      "PasswordPlaceHolder": "أدخل كلمة المرور الخاصة بك",
+      "Manage": "إدارة الحسابات",
+      "Password": "كلمة المرور",
+      "EnableLocation": "تفعيل الوصول إلى الموقع",
+      "EnableLocationDescription": "السماح بإذن الموقع لتحسين تجربتك وتوفير خدمات دقيقة.",
+      "AllowPermission": "السماح بالإذن",
+      "AccessCameraAndLocation": "السماح لتطبيق أنطرو بالوصول إلى الكاميرا والموقع",
+      "AccessCameraAndLocationDescription": "منح الوصول إلى موقعك وكاميرتك من أجل التحقق السلس.",
+      "Settings": "الذهاب إلى الإعدادات"
+    },
+    "Aadhaar": {
+      "Title": "ربط Aadhaar الخاص بك",
+      "Subtitle": "يرجى تقديم رقم Aadhaar المكون من 12 رقمًا.",
+      "AlreadyRegistered": "لقد وجدنا حسابًا مسجلاً بالفعل في Antro برقم الأديار ",
+      "SubTitle2": "يرجى إدخال رقم الأديار الكامل للتحقق والمطالبة بحسابك.",
+      "AadhaarLabel": "رقم Aadhaar",
+      "AadhaarPlaceholder": "أدخل بتنسيق \"xxxx xxxx xxxx\"",
+      "AadhaarFooterNoteStart": "يتم التعامل مع تحقق Aadhaar بأمان بواسطة",
+      "AadhaarFooterNoteEnd": "، المعتمد من قبل UIDAI.",
+      "Surepass": "سورباس",
+      "Heading": "تم العثور على حساب مرتبط",
+      "Proceed": "المتابعة",
+      "GoBack": "الرجوع",
+      "AadhaarServerDown": "خادم آدهار غير متاح",
+      "AadhaarServerDownDescription": "نحن غير قادرين على الاتصال بخوادم آدهار في الوقت الحالي. يرجى المحاولة مرة أخرى لاحقًا.",
+      "OtpErrorMessage": "عدد كبير جدًا من الطلبات"
+    },
+    "VerifyAadhaar": {
+      "OTPTitle": "التحقق من رمز التحقق لآدهار",
+      "OTPSubTitle": "لقد أرسلنا رمز التحقق إلى رقم الهاتف المحمول المرتبط بآدهار.",
+      "VerifyAadhaar": "تحقق من آدهار",
+      "OtpNotReceived": "لم تستلم رمز التحقق؟"
+    },
+    "CompleteProfile": {
+      "CompleteProfileTitle": "أكمل ملفك الشخصي",
+      "CompleteProfileSubtitle": "قم بإعداد كلمة المرور لتأمين حساب AOL الخاص بك",
+      "AadhaarTitle": "تفاصيل أدهار",
+      "AadhaarPlaceholder": "أدخل رقم الأدهار",
+      "VerifyAadhaarButton": "تحقق من أدهار",
+      "AadhaarInvalid": "الرجاء إدخال رقم أدهار صالح مكوّن من 12 رقمًا",
+      "AadhaarVerifyFailed": "فشل التحقق من أدهار. حاول مرة أخرى.",
+      "AadhaarVerifiedLabel": "أدهار تم التحقق منه",
+      "VerifiedDetails": "تفاصيل تم التحقق منها",
+      "PhoneLabel": "الهاتف:",
+      "AadhaarLabel": "أدهار:",
+      "ProfileDetails": "تفاصيل الملف الشخصي",
+      "AutoFilledFromAadhaar": "معبأ تلقائيًا من أدهار",
+      "Address": "العنوان",
+      "Gender": "النوع",
+      "DetailsCanBeUpdated": "يمكن تحديث التفاصيل لاحقًا من إعدادات الملف الشخصي",
+      "HealthCondition": "الحالة الصحية",
+      "MedicalHistory": "التاريخ الطبي:",
+      "OthersSpecify": "الآخرون: حدد:",
+      "SpecifyOtherMedicalConditions": "حدد الحالات الطبية الأخرى",
+      "TakingAnyMedicines": "هل تتناول أي أدوية:",
+      "UndergonePsychiatricTreatment": "هل خضعت لأي علاج نفسي:",
+      "DoYouSnore": "هل تشخر:",
+      "ProgramsTitle": "برامج فن الحياة التي تم الاشتراك بها:",
+      "ProgramName": "اسم البرنامج",
+      "Place": "المكان",
+      "Date": "التاريخ",
+      "TeacherName": "اسم المعلم",
+      "HappinessYLT": "السعادة / YLT",
+      "Part2AMP": "الجزء 2 / AMP / AOS",
+      "OnlyForAOLTeachers": "فقط لمعلمي AOL:",
+      "FullTime": "دوام كامل",
+      "PartTime": "دوام جزئي",
+      "EnterTeacherCode": "أدخل رمز المعلم",
+      "CreatePassword": "إنشاء كلمة المرور",
+      "EnterYourPassword": "أدخل كلمة المرور الخاصة بك",
+      "ConfirmPassword": "تأكيد كلمة المرور",
+      "ConfirmYourPassword": "أكد كلمة المرور الخاصة بك",
+      "AtLeast8Chars": "ما لا يقل عن 8 محارف",
+      "PasswordsMatch": "كلمتا المرور متطابقتان",
+      "CompleteSetupEnterCommunity": "أكمل الإعداد وادخل مجتمع AOL",
+      "TermsText": "بإتمام الإعداد، فإنك توافق على الانضمام إلى مجتمع فن الحياة واتباع إرشاداته.",
+      "Yes": "نعم",
+      "No": "لا",
+      "TeacherCodeLabel": "رمز المعلم:",
+      "TeacherCodePlaceholder": "أدخل رمز المعلم"
+    },
+
+    "MergeAccount": {
+      "HeaderTitle": "مرحبًا، لقد عثرنا على حسابك",
+      "HeaderSubTitle": "يمكنك دمج بياناتك مع حسابك الحالي أو إنشاء ملف تعريف جديد.",
+      "ExistingAccount": "حسابك الحالي",
+      "LinkedAccount": "الملفات المرتبطة بحسابك",
+      "MergeExistAccount": "هل ترغب في دمج حسابك مع الحساب الحالي؟",
+      "YesMergeAccount": "نعم، دمج مع الحساب الحالي.",
+      "NoMergeAccount": "لا، إنشاء ملف شخصي جديد",
+      "ConfirmMergeTitle": "تأكيد الدمج مع الحساب الحالي؟",
+      "ConfirmMergeSubTitle": "سيتم تحديث تفاصيل حسابك ودمجها مع الحساب الحالي.",
+      "ConfirmMerge": "تأكيد الدمج",
+      "CreateProfileTitle": "إنشاء ملف شخصي جديد؟",
+      "CreateProfileSubTitle": "سيتم إنشاء ملف شخصي جديد وإضافته إلى حسابك المرتبط برقم Aadhaar.",
+      "ContinueProfile": "الاستمرار مع الملف الشخصي الجديد"
+    },
+    "AadhaarSuccess": {
+      "Proceed": "إنهاء والمتابعة",
+      "VerifiedAadhaar": "رائع! تم التحقق من Aadhaar الخاص بك",
+      "aadhaarVerificationMessage": "تم التحقق من هويتك بأمان. يمكنك الآن الاستمتاع بالوصول السلس إلى جميع الميزات."
+    },
+
+    "CorpPassword": {
+      "Password": "كلمة المرور"
+    },
+    "ForgotUsername": {
+      "Title": "نسيت اسم المستخدم؟",
+      "SubTitle": "أدخل بريدك الإلكتروني أو رقم هاتفك لاسترجاع اسم المستخدم.",
+      "ButtonText": "إرسال اسم المستخدم",
+      "RemainderText": "هل تذكر اسم المستخدم؟",
+      "LogIn": "تسجيل الدخول"
+    },
+    "CreatePassword": {
+      "PasswordError": "يجب أن تكون كلمة المرور 8 أحرف على الأقل، وتشمل حرفاً كبيراً واحداً، ورقماً واحداً، ورمزاً خاصاً واحداً.",
+      "CurrentPassword": "أدخل كلمة المرور الحالية",
+      "InCorrectCurrent": "كلمة المرور الحالية غير صحيحة",
+      "NewPassword": "أدخل كلمة المرور الجديدة",
+      "ConfirmPassword": "أدخل تأكيد كلمة المرور",
+      "PasswordNotMatch": "كلمة المرور غير متطابقة",
+      "CreateDescription": "يجب أن تكون كلمة المرور الجديدة فريدة من الكلمات السابقة.",
+      "UpdateDescription": "أدخل كلمة المرور الحالية وكلمة مرور جديدة للتحديث.",
+      "CreatePassword": "إنشاء كلمة مرور جديدة"
+    },
+    "ForgotPassword": {
+      "Title": "نسيت كلمة المرور؟",
+      "SubTitle": "أدخل بريدك الإلكتروني أو رقم هاتفك لاسترجاع كلمة المرور.",
+      "ButtonText": "إرسال رابط إعادة تعيين",
+      "RemainderText": "هل تذكر كلمة المرور؟"
+    },
+    "ForgotPassCode": {
+      "Title": "نسيت الرمز السري؟",
+      "SubTitle": "أدخل بريدك الإلكتروني أو رقم هاتفك لاسترجاع الرمز السري.",
+      "ButtonText": "إرسال رابط إعادة تعيين",
+      "RemainderText": "هل تذكر الرمز السري؟"
+    },
+    "ChangeUsername": {
+      "Title": "تغيير اسم المستخدم",
+      "SubTitle": "تأكد من أن حسابك آمن مع اسم مستخدم جديد.",
+      "CurrentUsername": "اسم المستخدم الحالي",
+      "CurrentUsernamePlaceHolder": "أدخل اسم المستخدم الحالي",
+      "NewUsername": "اسم المستخدم الجديد",
+      "NewUsernamePlaceHolder": "أدخل اسم المستخدم الجديد",
+      "ConfirmUsername": "تأكيد اسم المستخدم",
+      "ConfirmUsernamePlaceHolder": "أدخل تأكيد اسم المستخدم",
+      "ErrorMessage": "اسم المستخدم غير متطابق"
+    },
+    "ChangePassword": {
+      "Title": "تغيير كلمة المرور",
+      "SubTitle": "تأكد من أن حسابك آمن مع كلمة مرور جديدة.",
+      "CurrentPassword": "كلمة المرور الحالية",
+      "CurrentPasswordPlaceHolder": "أدخل كلمة المرور الحالية",
+      "NewPassword": "كلمة المرور الجديدة",
+      "NewPasswordPlaceHolder": "أدخل كلمة المرور الجديدة",
+      "ConfirmPassword": "تأكيد كلمة المرور",
+      "ConfirmPasswordPlaceHolder": "أدخل تأكيد كلمة المرور",
+      "NewPasswordError": "استخدم 8 أحرف على الأقل، بما في ذلك الأرقام والرموز.",
+      "ConfirmPasswordError": "كلمة المرور غير متطابقة"
+    },
+    "VerifyCurrentPasscode": {
+      "Title": "التحقق من الرمز السري الحالي",
+      "SubTitle": "أدخل الرمز السري الحالي",
+      "CurrentPasscode": "الرمز السري الحالي",
+      "Next": "التالي"
+    },
+    "NewPasscode": {
+      "Title": "إعداد رمز سري جديد",
+      "SubTitle": "أدخل رمز سري جديد",
+      "NewPasscode": "الرمز السري الجديد",
+      "ConfirmPasscode": "تأكيد الرمز السري"
+    },
+    "ConfirmPasscode": {
+      "EnterTitle": "أدخل الرمز السري",
+      "Success": "تم التحقق من الرمز السري بنجاح!",
+      "Error": "الرمز السري غير متطابق. حاول مرة أخرى."
+    },
+    "CreatePasscode": {
+      "Title": "إنشاء رمز سري",
+      "SubTitle": "أدخل رمز سري آمن",
+      "ConfirmPasscode": "تأكيد الرمز السري",
+      "ReConfirmPasscode": "أعد إدخال الرمز السري لتأكيد",
+      "WrongPasscode": "الرمز السري خاطئ",
+      "Success": "تم تعيين الرمز السري بنجاح!"
+    },
+    "Registration": {
+      "Title": "معلومات شخصية",
+      "Tellus": "أخبرنا عنك",
+      "FirstName": "الاسم الأول",
+      "LastName": "الاسم الأخير",
+      "PhoneNumber": "رقم الهاتف"
+    },
+    "AdditionalDetails": {
+      "Title": "تفاصيل إضافية",
+      "UserId": "إنشاء معرف المستخدم*",
+      "Verify": "التحقق",
+      "Verified_PHONE_MSG": "تم التحقق من تفاصيل رقم الهاتف الخاص بك.",
+      "Verified_EMAIL_MSG": "تم التحقق من تفاصيل عنوان بريدك الإلكتروني",
+      "SendOTP": "التحقق من OTP",
+      "InvalidOTP": "OTP غير صالح!!!",
+      "Verified": "تم التحقق",
+      "Available": "متاح",
+      "OTPMobile": "أدخل OTP",
+      "OTPEmail": "أدخل OTP المرسل إلى بريدك الإلكتروني",
+      "ReceivedCode": "لم تتلقَ OTP؟",
+      "Resend": "إعادة الإرسال",
+      "Continue": "استمر",
+      "OTPTitle": "التحقق عبر OTP",
+      "OTPLabels": "يرجى إدخال رمز التحقق المكون من 4 أرقام المرسل إلى ",
+      "Update": "تحديث"
+    },
+    "Home": {
+      "Home": "الرئيسية",
+      "Search": "بحث",
+      "Calls": "مكالمات",
+      "Explore": "استكشاف",
+      "Menu": "القائمة",
+      "Connect": "اتصل",
+      "QRCodeSave": "اضغط لحفظ رمز الاستجابة السريعة في هاتفك",
+      "ExternalProfiles": "استكشاف الملفات الشخصية الجديدة",
+      "MakeInactive": "جعل غير نشط",
+      "UpdateProfile": "تحديث الملف الشخصي",
+      "Delete": "حذف",
+      "Cancel": "إلغاء",
+      "AntroProfiles": "ملفات أنترو الشخصية",
+      "CreateAnotherProfile": "إنشاء ملف شخصي جديد",
+      "Confirmation": "تأكيد",
+      "DeleteDescription": "هل أنت متأكد أنك تريد حذف الملف الشخصي النشط؟",
+      "DeleteEmptyDescription": "يرجى إنشاء ملفات شخصية للحذف.",
+      "PendingVerification": "ملفك الشخصي في مرحلة التحقق!!!",
+      "ProfileInComplete": "ملفك الشخصي غير مكتمل، يرجى استكمال ملفك الشخصي.",
+      "Skip": "تخطي",
+      "SocialReach": "دعنا نزيد من وصولك الاجتماعي",
+      "CompleteProfile": "قدم التفاصيل أدناه لإكمال ملفك الشخصي.",
+      "Submit": "إرسال",
+      "YourProfiles": "ملفاتك الشخصية",
+      "Default": "(افتراضي)"
+    },
+    "SideMenu": {
+      "MyProfiles": "ملفاتي الشخصية",
+      "ProfileLabel": "إدارة ملفاتك الشخصية",
+      "AddressBook": "دفتر العناوين",
+      "AddressLabel": "تنظيم جهات الاتصال الخاصة بك",
+      "SavedProfiles": "الملفات المحفوظة",
+      "SavedLabel": "الوصول إلى الملفات المحفوظة",
+      "Settings": "الإعدادات",
+      "SettingsLabel": "تخصيص تفضيلات التطبيق",
+      "PrivacyPolicy": "سياسة الخصوصية",
+      "PrivacyLabel": "تعرف على سياسات الخصوصية لدينا",
+      "TermsConditions": "الشروط والأحكام",
+      "TermsLabel": "مراجعة الشروط والأحكام",
+      "Logout": "تسجيل الخروج",
+      "LogoutLabel": "تسجيل الخروج بأمان",
+      "Meeting": "الاجتماع",
+      "Menu": "القائمة",
+      "Account": "الحساب",
+      "General": "عام",
+      "Yes": "نعم",
+      "LogoutDescription": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+      "No": "لا",
+      "AccountManage": "إدارة الحساب",
+      "AccountManageLabel": "تخصيص حسابك",
+      "DeleteAccount": "حذف الحساب",
+      "DeleteProfile": "حذف الملف الشخصي",
+      "DeleteAccountLable": "حذف حسابك",
+      "DeleteProfileLabel": "حذف الملف الشخصي النشط",
+      "DeleteConfirmation": "تأكيد حذف الحساب",
+      "DeleteAccountMessage": "هل أنت متأكد أنك تريد حذف حسابك؟ هذه العملية لا يمكن التراجع عنها وستحذف جميع بياناتك بشكل دائم.",
+      "agreeToTermsAndConditions": "أفهم وأوافق على الشروط والأحكام المتعلقة بتفاصيل الحساب.",
+      "DeletionScheduled": "تم جدولة حذف الحساب",
+      "ScheduledDescription": "تم جدولة حذف حسابك وسيتم حذفه نهائيًا خلال 24 ساعة.",
+      "UserDocuments": "الوثائق",
+      "UserDocumentLabel": "الوصول إلى مستنداتك",
+      "Biometric": "التعرف البيومتري",
+      "Passcode": "الرمز السري",
+      "UpdatePasscode": "تحديث الرمز السري",
+      "Password": "إنشاء كلمة مرور",
+      "UpdatePassword": "تحديث كلمة المرور",
+      "CreatedPasscode": "تم بالفعل إنشاء رمز التعريف الشخصي.",
+      "NotCreatedPasscode": "لم يتم تعيين رمز التعريف الشخصي.",
+      "CreatePassword": "تم إنشاء كلمة مرور بالفعل.",
+      "NotCreatedPassword": "لم يتم تعيين كلمة مرور.",
+      "SecurePassword": "كلمة مرور آمنة",
+      "UpdateUsername": "تحديث اسم المستخدم",
+      "ChangeUsernameDesciption": "تغيير اسم المستخدم",
+      "ResetUsername": "إعادة تعيين اسم المستخدم",
+      "ResetUsernameDesciption": "إعادة تعيين اسم المستخدم",
+      "LanguagePreference": "تفضيل اللغة",
+      "LanguagePreferenceLabel": "حدد لغتك المفضلة",
+      "FieldPrivacy": "خصوصية الحقل",
+      "FieldPrivacyLabel": "تحكم فيما هو مرئي للآخرين"
+    },
+    "FieldPrivacy": {
+      "ActiveProfile": "الملف الشخصي النشط",
+      "FieldHide": "الحقول لإخفائها",
+      "PrivateField": "الحقول لتعيينها كحقل خاص",
+      "AddFields": "إضافة حقول",
+      "AddHideFields": "إضافة حقول لإخفائها",
+      "AddPrivateFields": "أضف الحقول إلى الخاصة",
+      "ClearAll": "مسح الكل",
+      "Alias": "الاسم المستعار",
+      "Name": "الاسم",
+      "PhoneNumber": "رقم الهاتف",
+      "EmailId": "البريد الإلكتروني",
+      "Designation": "الوظيفة",
+      "Department": "القسم",
+      "SubDepartment": "القسم الفرعي",
+      "HideInfoMessage": "سيتم إخفاء هذه الحقول بالكامل عن الجميع، بما في ذلك اتصالاتك. يمكن فقط لك رؤيتها.",
+      "PrivateInfoMessage": "ستكون هذه الحقول مرئية فقط للمستخدمين المتصلين بك. لن يتمكن الآخرون من رؤيتها حتى يتواصلوا معك.",
+      "SaveAndApply": "حفظ وتطبيق"
+    },
+    "Footer": {
+      "bottomTabList": ["الرئيسية", "بحث", "استكشاف", "الدردشات", "القائمة"]
+    },
+    "ToastMessage": {
+      "ProfileSaveSuccess": "تم حفظ الملف الشخصي بنجاح.",
+      "ProfileUnsave": "تم إزالة الملف الشخصي من القائمة المحفوظة.",
+      "DeleteProfile": "تم حذف الملف الشخصي بنجاح"
+    },
+    "ViewProfile": {
+      "ViewProfile": "عرض الملف الشخصي",
+      "About": "حول",
+      "Likes": "الإعجابات",
+      "Comments": "التعليقات",
+      "Reply": "الرد",
+      "AddComment": "إضافة تعليق",
+      "Post": "نشر",
+      "Address": "العنوان",
+      "Website": "الموقع الإلكتروني",
+      "Location": "الموقع",
+      "City": "المدينة",
+      "Country": "الدولة",
+      "Postal": "الرمز البريدي",
+      "Designation": "الوظيفة",
+      "Department": "القسم",
+      "SubDepartment": "القسم الفرعي",
+      "NoComments": "لا تعليقات!",
+      "ComingSoon": "قريباً",
+      "SendRequest": "إرسال الطلب",
+      "VerficationRequestLabel": "هل أنت متأكد أنك تريد إرسال طلب التحقق إلى",
+      "RequestSent": "تم إرسال الطلب",
+      "Approved": "تم الموافقة",
+      "DeleteComment": "احذف هذا التعليق؟",
+      "DeleteCommentLabel": "هل أنت متأكد أنك تريد حذف هذا التعليق؟ لا يمكن التراجع عن هذا الإجراء."
+    },
+    "Offline": {
+      "Offline": "لا يوجد اتصال بالإنترنت",
+      "Label": "يرجى التحقق من اتصال الإنترنت الخاص بك وحاول مرة أخرى!",
+      "Retry": "إعادة المحاولة"
+    },
+
+    "QRscreen": {
+      "ScanLabel": "امسح هذا الملف الشخصي واتصل!",
+      "AlignCamera": "محاذاة رمز الاستجابة السريعة\nلماسح الملف الشخصي.",
+      "PoweredBy": "مدعوم من أنتروا"
+    },
+    "Notification": {
+      "Notification": "الإشعارات",
+      "MarkAllRead": "تحديد الكل كمقروء",
+      "NoNotifications": "لا توجد إشعارات بعد.",
+      "NoPendingRequests": "لا توجد طلبات معلقة.",
+      "RequestVerification": " طلب التحقق من الهوية من ",
+      "Accept": "قبول",
+      "Decline": "رفض",
+      "DeclineWarn": "هل أنت متأكد أنك تريد الرفض؟",
+      "DeclineMessageRequest": "رفض هذا الطلب سيقوم بإشعار ",
+      "DeclineMessageRequestWarn": " ولن يتمكنوا من التحقق من هويتك.",
+      "DeclineRequest": "رفض الطلب",
+      "ConfirmIdentity": "تأكيد التحقق من الهوية",
+      "ConfirmIdentityLabel": "أنت على وشك الموافقة على طلب التحقق من الهوية من ",
+      "ProceedWithIdentityIOS": "يرجى المتابعة مع تحقق faceId لإتمام العملية.",
+      "ProceedWithIdentity": "يرجى المتابعة مع التحقق البيومتري لإتمام العملية.",
+      "ProceedToVerify": "الرجاء المتابعة للتحقق",
+      "VerificationApproved": "تمت الموافقة على التحقق!",
+      "VerificationApprovedDescription": "لقد منحت بنجاح",
+      "ViewProfile": "لعرض ملفك الشخصي.",
+      "SendRequest": "هل ترغب في إرسال طلب لهم؟ ",
+      "YesSend": "نعم، إرسال",
+      "PendingRequests": "قيد الانتظار",
+      "General": "عام",
+      "RequestSent": "تم إرسال طلب التحقق!",
+      "RequestSentSuccess": "تم إرسال طلبك بنجاح.",
+      "To": "إلى",
+      "ProfileRequestTitle": "طلب التحقق من الملف الشخصي",
+      "ProfileRequestMessage": "طلب شخص ما التحقق من هويتك. هل تريد قبول أو رفض هذا الطلب؟",
+      "RequestAccepted": "تم قبول الطلب بنجاح",
+      "RequestDeclined": "تم رفض الطلب بنجاح"
+    },
+    "Settings": {
+      "ScreenName": "الإعدادات",
+      "ResetPassword": "إعادة تعيين كلمة المرور",
+      "SecureResetPassword": "حماية حسابك",
+      "Logout": "تسجيل الخروج",
+      "Submit": "إرسال",
+      "Cancel": "إلغاء",
+      "EnterPassword": "أدخل كلمة المرور",
+      "Login": "تسجيل الدخول باستخدام",
+      "UpdatePassword": "تحديث كلمة المرور",
+      "UpdatePasswordSecurely": "تحديث كلمة المرور بأمان",
+      "ResetPasswordSecurely": "إعادة تعيين كلمة المرور بأمان"
+    },
+    "ManageAccount": {
+      "ManageAccount": "إدارة حسابك",
+      "UserAccount": "حساب المستخدم",
+      "UserAccountLabel": "الوصول إلى حسابك الرئيسي"
+    },
+    "AccountDetails": {
+      "AccountDetails": "تحديث الحساب",
+      "FullName": "الاسم الكامل"
+    },
+    "MyProfiles": {
+      "MyProfileLabel": "الملفات الشخصية",
+      "Title": "هل ترغب في إنشاء ملف شخصي آخر؟",
+      "SubTitle": "لنزيد من وصولك الاجتماعي",
+      "ButtonTitle": "إنشاء ملف شخصي جديد"
+    },
+    "AddressBook": {
+      "AddressBook": "دفتر العناوين",
+      "EmptyBook": "لا توجد ملفات شخصية في دفتر العناوين!",
+      "RemoveProfile": "هل أنت متأكد أنك تريد إزالة",
+      "RemoveLabel": "من دفتر العناوين الخاص بك؟"
+    },
+    "SimilarProfiles": {
+      "ScreenName": "الملفات الشخصية المشابهة",
+      "EmptyProfiles": "ابدأ بالبحث عن ملف شخصي",
+      "NotFound": "لم يتم العثور على النتائج",
+      "NoResultsDescription": "لم نتمكن من العثور على أي تطابقات. يرجى المحاولة مرة أخرى.",
+      "Global": "عالمي",
+      "Designation": "المسمى الوظيفي"
+    },
+    "Documents": {
+      "ScreenName": "مستنداتك",
+      "Screen2": "رفع مستند",
+      "Upload": "رفع مستندك",
+      "Add": "أضف+",
+      "AddLabel": "اختر من الخيارات",
+      "SelectCategory": "اختر فئة الملف*",
+      "Filename": "أدخل اسم الملف*",
+      "FilenamePlaceholder": "أدخل اسم الملف",
+      "SelectFile": "اختر الملف للرفع",
+      "NoDocuments": "ليس لديك مستندات لعرضها!!!",
+      "File_name": "اسم الملف"
+    },
+    "chats": {
+      "NoAnnouncements": "لا توجد إعلانات جديدة حتى الآن.",
+      "NoEvents": "لا توجد أحداث لعرضها في الوقت الحالي.",
+      "NoChats": "لا توجد رسائل بعد.",
+      "Search": "بحث ...",
+      "Chats": "الدردشات",
+      "Events": "الفعاليات",
+      "Announcement": "الإعلانات"
+    },
+    "ChatDetail": {
+      "Audio": "صوت"
+    },
+    "GroupInfo": {
+      "Group": "المجموعة",
+      "Members": "الأعضاء",
+      "GroupName": "أدخل اسم المجموعة",
+      "Ok": "موافق"
+    },
+    "StyleProfile": {
+      "StyleProfile": "قم بتنسيق ملفك الشخصي",
+      "SelectTemplate": "اختر القالب الخاص بك",
+      "Finish": "إنهاء"
+    },
+
+    "ShareProfile": {
+      "ShareText": "مشاركة الملف الشخصي",
+      "QRCodeSave": "اضغط لحفظ رمز الاستجابة السريعة في هاتفك"
+    },
+    "SavedProfiles": {
+      "NoProfiles": "لا توجد ملفات شخصية محفوظة",
+      "SavedProfiles": "الملفات الشخصية المحفوظة",
+      "RemoveProfile": "هل أنت متأكد أنك تريد إزالة",
+      "RemoveLabel": "من قائمة الملفات الشخصية المحفوظة؟"
+    },
+    "Camera": {
+      "PreviewVideo": "اضغط لمعاينة الفيديو الخاص بك",
+      "RecordingLabel": "تسجيل الفيديو، يرجى أن تكون مستقيماً!!!",
+      "NoAccessCamera": "لا يوجد وصول إلى الكاميرا!",
+      "NoAccessRecording": "لا يوجد وصول للتسجيل!",
+      "FollowInstructions": "يرجى اتباع التعليمات أدناه:",
+      "Photo": "صورة",
+      "Video": "فيديو",
+      "Unauthorized": "محاولة تسجيل دخول غير مصرح بها",
+      "FaceVerificationFailed": "فشل التحقق من الوجه بسبب عدم تطابق الهوية. الوجه الممسوح لا يتطابق مع هوية المستخدم المسجل.",
+      "FaceNotCentered": "يرجى وضع وجهك في منتصف الإطار قبل الالتقاط.",
+      "TryAgain": "حاول مرة أخرى",
+      "Capture": "التقاط",
+      "Retake": "أعد المحاولة",
+      "ZoomOptions": {
+        "PointFive": ".5",
+        "One": "1",
+        "Three": "3"
+      },
+      "ScanReceiptHeaderText": "تسجيل الفيديو",
+      "ScanQRCode": "مسح رمز الاستجابة السريعة",
+      "ErrorReasons": "فشلت عملية التحقق بسبب الأسباب التالية:",
+      "ReSumbit": "إعادة الإرسال",
+      "PermissionLabel": "التحقق من إذن الكاميرا!\nيرجى التحلي بالصبر",
+      "Verify": "تحقق من هويتك",
+      "PositionFace": "وضع وجهك بشكل مستقيم داخل الدائرة أدناه",
+      "loadingMessages": [
+        "جاري معالجة طلبك...",
+        "من فضلك انتظر لحظة...",
+        "نحن قريبون جدًا، شكرًا لصبرك!",
+        "قريبًا، فقط لحظات...",
+        "قاربنا على الانتهاء، شكرًا لانتظارك...",
+        "نحن في المراحل النهائية...",
+        "أنت قريب جدًا...",
+        "العملية على وشك الانتهاء..."
+      ]
+    },
+    "PendingVerification": {
+      "Title": "التحقق المعلق",
+      "Subtitle": "لقد بدأ التحقق من ملفك الشخصي! يرجى الانتظار حوالي نصف ساعة إلى ساعة لإتمام عملية التحقق!",
+      "ButtonTitle": "ابدأ من جديد",
+      "OR": "أو",
+      "Attention": "انتبه!!!",
+      "FailedLabel": "تفاصيلك غير موجودة كمستخدم قديم، يرجى متابعة ملء تفاصيل المستخدم الجديد."
+    },
+
+    "IntroScreen": {
+      "Title": "اكتشف ملفات Antro الشخصية",
+      "SubTitle": "مساعدك الشخصي للعثور على ملفات Antro الشخصية",
+      "GetStarted": "ابدأ"
+    },
+
+    "Privacy": {
+      "ScreenName": "سياسة الخصوصية"
+    },
+
+    "ProfileDetails": {
+      "ScreenName": "تفاصيل الملف الشخصي"
+    },
+    "JailBreak": {
+      "Error": "خطأ!!!",
+      "Subtitle": "جهازك مكسور الحماية!",
+      "Description": "هذا التطبيق غير مدعوم على الأجهزة المكشوفة."
+    },
+    "Permissions": {
+      "Granted": "تم منح إذن قراءة وكتابة الملفات",
+      "Denied": "تم رفض إذن الملف. يرجى تمكينه من الإعدادات.",
+      "Error": "خطأ في طلب إذن الملف:",
+      "ErrorRequesting": "حدث خطأ أثناء طلب إذن الملف.",
+      "IoSError": "خطأ في التحقق من إذن ملفات iOS:",
+      "IOSErrorRequesting": "حدث خطأ أثناء التحقق من أذونات iOS."
+    },
+    "CreateBusiness": {
+      "BusinessInfo": "معلومات العمل",
+      "ChooseInterest": "اختر اهتماماتك.",
+      "JobTitle": "المسمى الوظيفي",
+      "Company": "الشركة",
+      "SelectService": "اختر الخدمة",
+      "Website": "الموقع الإلكتروني",
+      "WebsiteLabel": "اسم الموقع الإلكتروني فقط",
+      "Address": "العنوان",
+      "City": "المدينة",
+      "Country": "البلد",
+      "ZIP": "الرمز البريدي / الرمز البريدي",
+      "Next": "التالي",
+      "Continue": "استمر",
+      "Validations": {
+        "JobTitle": "يرجى إدخال المسمى الوظيفي",
+        "Company": "يرجى إدخال اسم الشركة",
+        "Services": "يرجى اختيار الخدمات",
+        "Website": "يرجى إدخال الموقع الإلكتروني",
+        "Address": "يرجى إدخال العنوان",
+        "City": "يرجى إدخال المدينة",
+        "Country": "يرجى اختيار البلد",
+        "PostalCode": "يرجى إدخال الرمز البريدي"
+      }
+    },
+    "UserDetails": {
+      "UserName": "اسم المستخدم",
+      "FullName": "الاسم الكامل"
+    },
+    "CreateProfile": {
+      "ProfileInfo": "معلومات الملف الشخصي",
+      "ChooseInterest": "اختر اهتماماتك.",
+      "AddPhoto": "أضف صورتك",
+      "ProfileType": "نوع الملف الشخصي",
+      "NameOnCard": "الاسم (3 حروف على الأقل)",
+      "EmailAddress": "أدخل بريدك الإلكتروني",
+      "PhoneNumber": "أدخل رقم هاتفك",
+      "AboutMe": "عنّي",
+      "Next": "التالي",
+      "Continue": "استمرار",
+      "CreateProfile": "إنشاء الملف الشخصي",
+      "EditProfile": "تحديث الملف الشخصي",
+      "GetLocation": "الحصول على الموقع",
+      "SearchCategory": "ابحث عن فئة",
+      "SelectCategory": "اختر الفئة",
+      "SelectSubCategory": "اختر الفئة الفرعية",
+      "Validations": {
+        "ProfilePic": "يرجى اختيار صورة للملف الشخصي",
+        "Profile": "يرجى اختيار نوع الملف الشخصي",
+        "NameCard": "يرجى إدخال اسمك على البطاقة",
+        "Email": "يرجى إدخال بريدك الإلكتروني",
+        "Phone": "يرجى إدخال رقم هاتفك",
+        "AboutMe": "يرجى إدخال تفاصيل عني",
+        "FirstNames": "يرجى إدخال اسمك الأول",
+        "LastNames": "يرجى إدخال اسمك الأخير"
+      },
+      "FirstName": "أدخل اسمك الأول",
+      "LastName": "أدخل اسمك الأخير",
+      "DOB": "تاريخ الميلاد",
+      "PersonalInformation": "المعلومات الشخصية",
+      "ImageUploadError": "فشل تحميل الصورة!!",
+      "Name": "أدخل اسمك",
+      "EmailAvailable": "البريد الإلكتروني غير متاح!",
+      "PhoneAvailable": "الهاتف غير متاح!",
+      "NameLabel": "الاسم",
+      "NameLabelRequired": "الاسم*",
+      "EmailLabel": "البريد الإلكتروني",
+      "SelectProfile": "اختر الملف الشخصي لإضافته إلى دفتر العناوين",
+      "ImageOptions": {
+        "SelectOption": "اختر من الخيارات",
+        "Camera": "الكاميرا",
+        "Gallery": "المعرض",
+        "Remove": "إزالة"
+      },
+      "UserName": "اسم المستخدم",
+      "AliasName": "الاسم المستعار",
+      "AliasNameRequired": "الاسم المستعار*",
+      "Location": "الموقع"
+    },
+    "AuthenticCaller": {
+      "NoContacts": "لا توجد جهات اتصال متاحة",
+      "NoResults": "لم يتم العثور على نتائج لـ \"{{searchQuery}}\"",
+      "CheckSpelling": "تحقق من التهجئة أو جرب بحثًا جديدًا",
+      "NoCallLogs": "لا توجد سجلات مكالمات حديثة متاحة"
+    }
+  },
+  "imageErrors": "\u2B22 الصورة المعروضة تبدو مكسورة أو غير مكتملة.\n\u2B22 لم تمر الصورة المقدمة بالتحقق ضد الصورة المخزنة للملف الشخصي.\n\u2B22 الصورة المرسلة لا تطابق الصورة المتوقعة للملف الشخصي.\n\u2B22 تأكد من أن الصورة المقدمة ذات جودة عالية وواضحة بشكل جيد.\n\u2B22 تحقق من أن الصورة تلبي الأبعاد المطلوبة.",
+  "ProfileLikes": {
+    "ProfileLikes": "إعجابات الملف الشخصي"
+  }
+}

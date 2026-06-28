@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "77403303005",
+    "project_id": "antrocorp-10071",
+    "storage_bucket": "antrocorp-10071.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77403303005:android:009d6786844dd7ff1a31b4",
+        "android_client_info": {
+          "package_name": "com.antro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo7ZenoLui4ZUkUP85oebLpYHvzbfNQzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77403303005:android:4c53a128b1fd01931a31b4",
+        "android_client_info": {
+          "package_name": "com.antro.uae"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo7ZenoLui4ZUkUP85oebLpYHvzbfNQzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true,
+    "moduleResolution": "node",
+    "allowJs": true,
+    "jsx": "react",
+    "typeRoots": ["./typings", "./node_modules/@types"],
+    "types": ["jest", "react", "react-native"]
+  },
+  "extends": "@tsconfig/react-native/tsconfig.json",
+  "include": ["@types", "src/**/*"]
+}

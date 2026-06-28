@@ -1,0 +1,7 @@
+<svg width="14" height="17" viewBox="0 0 14 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.719971 12V1H9.76612" stroke="#222222" stroke-linecap="round" stroke-linejoin="round"/>
+<mask id="path-2-inside-1_1_7618" fill="white">
+<rect x="2.5293" y="3" width="10.8554" height="14" rx="1"/>
+</mask>
+<rect x="2.5293" y="3" width="10.8554" height="14" rx="1" stroke="#222222" stroke-width="3" mask="url(#path-2-inside-1_1_7618)"/>
+</svg>

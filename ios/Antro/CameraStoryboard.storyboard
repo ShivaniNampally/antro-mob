@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaTouchPlugin" version="21678"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Camera View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController storyboardIdentifier="CameraViewController" id="BYZ-38-t0r" customClass="CameraViewController" customModule="Antro" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <!-- Title Label -->
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Verify Your Identity" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TitleLabel">
+                                <rect key="frame" x="20" y="100" width="353" height="36"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                <color key="textColor" red="0.2" green="0.2" blue="0.2" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            
+                            <!-- Step Label -->
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Step 1 of 6" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="StepLabel">
+                                <rect key="frame" x="20" y="150" width="353" height="21"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18"/>
+                                <color key="textColor" red="0.4" green="0.4" blue="0.4" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            
+                            <!-- Camera Preview Container -->
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="PreviewView">
+                                <rect key="frame" x="16.666666666666668" y="246" width="360" height="360"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="360" id="PreviewWidth"/>
+                                    <constraint firstAttribute="height" constant="360" id="PreviewHeight"/>
+                                </constraints>
+                            </view>
+                            
+                            <!-- Progress Bar -->
+                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.0" translatesAutoresizingMaskIntoConstraints="NO" id="ProgressBar">
+                                <rect key="frame" x="50" y="636" width="293" height="4"/>
+                                <color key="progressTintColor" systemColor="systemBlueColor"/>
+                            </progressView>
+                            
+                            <!-- Instruction Label -->
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Position your face in the circle" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="InstructionLabel">
+                                <rect key="frame" x="20" y="670" width="353" height="80"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <color key="textColor" red="0.3" green="0.3" blue="0.3" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            
+                        </subviews>
+                        <color key="backgroundColor" red="0.835" green="0.882" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <!-- Title Label Constraints -->
+                            <constraint firstItem="TitleLabel" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="TitleLeading"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="TitleLabel" secondAttribute="trailing" constant="20" id="TitleTrailing"/>
+                            <constraint firstItem="TitleLabel" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="41" id="TitleTop"/>
+                            
+                            <!-- Step Label Constraints -->
+                            <constraint firstItem="StepLabel" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="StepLeading"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="StepLabel" secondAttribute="trailing" constant="20" id="StepTrailing"/>
+                            <constraint firstItem="StepLabel" firstAttribute="top" secondItem="TitleLabel" secondAttribute="bottom" constant="14" id="StepTop"/>
+                            
+                            <!-- Preview View Constraints -->
+                            <constraint firstItem="PreviewView" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="PreviewCenterX"/>
+                            <constraint firstItem="PreviewView" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="PreviewCenterY"/>
+                            
+                            <!-- Progress Bar Constraints -->
+                            <constraint firstItem="ProgressBar" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="50" id="ProgressLeading"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="ProgressBar" secondAttribute="trailing" constant="50" id="ProgressTrailing"/>
+                            <constraint firstItem="ProgressBar" firstAttribute="top" secondItem="PreviewView" secondAttribute="bottom" constant="30" id="ProgressTop"/>
+                            
+                            <!-- Instruction Label Constraints -->
+                            <constraint firstItem="InstructionLabel" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="InstructionLeading"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="InstructionLabel" secondAttribute="trailing" constant="20" id="InstructionTrailing"/>
+                            <constraint firstItem="InstructionLabel" firstAttribute="top" secondItem="ProgressBar" secondAttribute="bottom" constant="30" id="InstructionTop"/>
+                            <constraint firstItem="InstructionLabel" firstAttribute="height" constant="80" id="InstructionHeight"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                    </view>
+                    <connections>
+                        <outlet property="titleLabel" destination="TitleLabel" id="TitleConnection"/>
+                        <outlet property="stepLabel" destination="StepLabel" id="StepConnection"/>
+                        <outlet property="previewView" destination="PreviewView" id="PreviewConnection"/>
+                        <outlet property="progressBar" destination="ProgressBar" id="ProgressConnection"/>
+                        <outlet property="instructionLabel" destination="InstructionLabel" id="InstructionConnection"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="20" y="84"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document> 

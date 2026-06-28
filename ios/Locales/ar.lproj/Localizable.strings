@@ -1,0 +1,51 @@
+/* 
+  Localizable.strings
+  Antro
+
+  Created by Antro on 18/01/25.
+  
+*/
+"AppName" = "أنترو";
+"Active" = "نشط";
+"ErrorMessage" = "خطأ في الخادم الداخلي!";
+"SplashLabel" = "مساعدتك في هويتك";
+"Skip" = "تخطي";
+"GetStarted" = "ابدأ الآن";
+"ChooseLanguage" = "اختر لغتك";
+"LanguageUpdateInfo" = "يمكنك تحديث لغتك في إعدادات التطبيق لاحقاً.";
+"Confirm" = "تأكيد";
+"DescriptionPassword" = "يرجى إدخال كلمة المرور الخاصة بك لتسجيل الدخول.";
+"PasswordNotEnabled" = "كلمة المرور غير مفعلة";
+"Login" = "تسجيل الدخول";
+"HeaderTitle" = "انضم إلينا اليوم";
+"Subtitle" = "افتح عالم من العلاقات";
+"Email" = "اسم المستخدم / البريد الإلكتروني / الهاتف";
+"Signup" = "التسجيل";
+"EmailPlaceHolder" = "أدخل بريدك الإلكتروني / هاتفك";
+"PasswordPlaceHolder" = "أدخل كلمة المرور الخاصة بك";
+"Manage" = "إدارة الحسابات";
+"Password" = "كلمة المرور";
+"ForgotUsernameTitle" = "نسيت اسم المستخدم؟";
+"ForgotPasswordTitle" = "نسيت كلمة المرور؟";
+"SendOTP" = "التحقق من OTP";
+"InvalidOTP" = "OTP غير صالح!!!";
+"Verified" = "تم التحقق";
+"OTPMobile" = "أدخل OTP";
+"Resend" = "إعادة الإرسال";
+"Continue" = "استمر";
+"Home" = "الرئيسية";
+"Search" = "بحث";
+"Explore" = "استكشاف";
+"Menu" = "القائمة";
+"Connect" = "اتصل";
+"QRCodeSave" = "اضغط لحفظ رمز الاستجابة السريعة في هاتفك";
+"CompleteProfile" = "قدم التفاصيل أدناه لإكمال ملفك الشخصي.";
+"Submit" = "إرسال";
+"Address" = "العنوان";
+"City" = "المدينة";
+"Country" = "الدولة";
+"Postal" = "الرمز البريدي";
+"About" = "حول";
+"Logout" = "تسجيل الخروج";
+"Attention" = "انتبه!!!";
+"PermissionLabel" = "التحقق من إذن الكاميرا!";

@@ -1,0 +1,705 @@
+{
+  "Texts": {
+    "AppName": "Antro",
+    "AppStates": {
+      "Active": "active"
+    },
+    "ComingSoon": {
+      "Title": "Feature Under Construction",
+      "SubTitle": "Stay tuned! Exciting features are in progress and will be available shortly.",
+      "Notify": "Notify Me"
+    },
+    "PlatformBundleId": {
+      "bundle": "com.antro"
+    },
+    "Common": {
+      "Image": "https://antro-dev-backend.s3.ap-south-1.amazonaws.com/media/public/profile_bg_img.jpeg",
+      "Splash": "https://antro-dev-backend.s3.ap-south-1.amazonaws.com/assets/images/app_spashscreen/1.png",
+      "ErrorMessage": "Internal server error!"
+    },
+    "Splash": {
+      "SplashLabel": "Your Identity assistance"
+    },
+    "Intro": {
+      "Skip": "Skip",
+      "GetStarted": "Get Started",
+      "ChooseLanguage": "Choose Your Language",
+      "LanguageUpdateInfo": "You can update your language in app settings later.",
+      "Confirm": "Confirm"
+    },
+    "Session": {
+      "DescriptionPassword": "Please enter your password to log in.",
+      "PasswordNotEnabled": "Password is not Enabled",
+      "PasscodeNotEnabled": "Passcode is not Enabled",
+      "FingerPrintNotEnabled": "Fingerprint is not Enabled",
+      "Antro": "Antro",
+      "Passcode": "Enter Passcode",
+      "Password": "Enter Password",
+      "PinLabel": "6-digit PIN",
+      "Fingerprint": "Fingerprint",
+      "Login": "Login"
+    },
+    "Login": {
+      "HeaderTitle": "Join Us Today",
+      "Subtitle": "Unlock a World of Connections",
+      "Email": "Username / Email / Phone",
+      "Signup": "Sign Up",
+      "OR": "or",
+      "EmailPlaceHolder": "Enter your Email / Phone",
+      "UserPlaceHolder": "Enter Username/Email/Phone",
+      "PasswordPlaceHolder": "Enter your password",
+      "Manage": "Manage Accounts",
+      "Password": "Password",
+      "EnableLocation": "Enable location access",
+      "EnableLocationDescription": "Allow location permission to enhance your experience and provide accurate services.",
+      "AllowPermission": "Allow Permission",
+      "AccessCameraAndLocation": "Allow Antro to access your camera and location",
+      "AccessCameraAndLocationDescription": "Grant access to your location and camera for seamless verification.",
+      "Settings": "Go to Settings"
+    },
+    "Aadhaar": {
+      "Title": "Link Your Aadhaar",
+      "Subtitle": "Choose your preferred verification method below.",
+      "SubtitlePhotos": "Please upload clear photos of both sides of your Aadhaar card.",
+      "EnterAadhaarNumber": "Enter Aadhaar Number",
+      "UploadAadhaarPhotos": "Upload Aadhaar Photos",
+      "AadhaarFooterNoteStart": "Your Aadhaar information is secured and encrypted. We use ",
+      "Surepass": "Surepass",
+      "AadhaarFooterNoteEnd": " verification to ensure authentic community membership.",
+      "FrontSide": "Front Side of Aadhaar",
+      "BackSide": "Back Side of Aadhaar",
+      "TapToUploadFront": "Tap to upload front side",
+      "TapToUploadBack": "Tap to upload back side",
+      "ChangeFront": "Change front side",
+      "ChangeBack": "Change back side",
+      "VerifyPhotos": "Verify Photos",
+      "UploadPhotosError": "Please upload clear photos of both sides of your Aadhaar card.",
+      "Heading": "We Found a Linked Account",
+      "Proceed": "Proceed",
+      "GoBack": "Go Back",
+      "AadhaarServerDown": "Aadhaar Server Down",
+      "AadhaarServerDownDescription": "We're unable to connect to Aadhaar servers at the moment.Please try again later.",
+      "OtpErrorMessage": "Too many requests",
+      "AlreadyRegistered": "We found an account already registered in Antro with the Aadhaar number ",
+      "SubTitle2": "Please enter the full Aadhaar number to verify and claim your account.",
+      "AadhaarLabel": "Aadhaar Number",
+      "AadhaarPlaceholder": "Enter in \"xxxx xxxx xxxx\" format"
+    },
+    "VerifyAadhaar": {
+      "OTPTitle": "Aadhaar OTP Verification",
+      "OTPSubTitle": "We 've sent an OTP to the mobile number linked with your Aadhaar.",
+      "VerifyAadhaar": "Verify Aadhaar",
+      "OtpNotReceived": "Didn't receive the otp?"
+    },
+    "CompleteProfile": {
+      "CompleteProfileTitle": "Complete Your Profile",
+      "CompleteProfileSubtitle": "Set up the password to secure your AOL account",
+      "AadhaarTitle": "Aadhaar Details",
+      "AadhaarPlaceholder": "Enter Aadhaar number",
+      "VerifyAadhaarButton": "Verify Aadhaar",
+      "AadhaarInvalid": "Please enter a valid 12-digit Aadhaar number",
+      "AadhaarVerifyFailed": "Failed to verify Aadhaar. Try again.",
+      "AadhaarVerifiedLabel": "Aadhaar verified",
+      "VerifiedDetails": "Verified Details",
+      "PhoneLabel": "Phone:",
+      "AadhaarLabel": "Aadhaar:",
+      "ProfileDetails": "Profile Details",
+      "AutoFilledFromAadhaar": "Auto-filled from Aadhaar",
+      "Address": "Address",
+      "Gender": "Gender",
+      "DetailsCanBeUpdated": "Details can be updated later from profile settings",
+      "HealthCondition": "Health Condition",
+      "MedicalHistory": "Medical History:",
+      "OthersSpecify": "Others: Specify:",
+      "SpecifyOtherMedicalConditions": "Specify other medical conditions",
+      "TakingAnyMedicines": "Taking any Medicines:",
+      "UndergonePsychiatricTreatment": "Undergone any Psychiatric Treatment:",
+      "DoYouSnore": "Do you Snore:",
+      "ProgramsTitle": "THE ART OF LIVING Programs Taken:",
+      "ProgramName": "Program Name",
+      "Place": "Place",
+      "Date": "Date",
+      "TeacherName": "Teacher Name",
+      "HappinessYLT": "Happiness/YLT",
+      "Part2AMP": "Part-2/AMP/AOS",
+      "OnlyForAOLTeachers": "Only for AOL Teachers:",
+      "FullTime": "Full time",
+      "PartTime": "Part time",
+      "EnterTeacherCode": "Enter teacher code",
+      "CreatePassword": "Create Password",
+      "EnterYourPassword": "Enter your password",
+      "ConfirmPassword": "Confirm Password",
+      "ConfirmYourPassword": "Confirm your password",
+      "AtLeast8Chars": "At least 8 characters",
+      "PasswordsMatch": "Passwords match",
+      "CompleteSetupEnterCommunity": "Complete Setup & Enter AOL Community",
+      "TermsText": "By completing setup, you agree to join the Art of Living community and follow our guidelines.",
+      "Yes": "Yes",
+      "No": "No",
+      "TeacherCodeLabel": "Teacher Code:",
+      "TeacherCodePlaceholder": "Enter teacher code"
+    },
+    "MergeAccount": {
+      "HeaderTitle": "Hi, we found your account",
+      "HeaderSubTitle": "You can merge your details with your existing account or create new profile.",
+      "ExistingAccount": "Your Existing Account",
+      "LinkedAccount": "Profiles linked your account",
+      "MergeExistAccount": "Would you like to merge your account with your existing account?",
+      "YesMergeAccount": " Yes, merge with Existing Account.",
+      "NoMergeAccount": "No, create a New Profile",
+      "ConfirmMergeTitle": "Confirm Merge with the Existing Account?",
+      "ConfirmMergeSubTitle": "Your account details will be updated and merged with the existing account.",
+      "ConfirmMerge": "Confirm Merge",
+      "CreateProfileTitle": "Create a New Profile?",
+      "CreateProfileSubTitle": "A new profile will be created and added to your Aadhaar-linked account.",
+      "ContinueProfile": "Continue with New Profile"
+    },
+    "AadhaarSuccess": {
+      "Proceed": "Finish & Proceed",
+      "VerifiedAadhaar": "Great! Your Aadhaar is Verified",
+      "aadhaarVerificationMessage": "Your identity has been securely verified. You can now enjoy seamless access to all features."
+    },
+    "CorpPassword": {
+      "Password": "Password"
+    },
+    "ForgotUsername": {
+      "Title": "Forgot Username?",
+      "SubTitle": "Enter your registered email or phone number to retrieve your username.",
+      "ButtonText": "Send Username",
+      "RemainderText": "Remember your username?",
+      "LogIn": "Log In"
+    },
+    "CreatePassword": {
+      "PasswordError": "Password must be at least 8 characters long, include 1 uppercase letter, 1 number, and 1 special symbol.",
+      "CurrentPassword": "Enter your Current Password",
+      "InCorrectCurrent": "Current password is incorrect",
+      "NewPassword": "Enter your New Password",
+      "ConfirmPassword": "Enter your Confirm Password",
+      "PasswordNotMatch": "Password does not match",
+      "CreateDescription": "Your new password must be unique from those previously used.",
+      "UpdateDescription": "Enter your current password and a new password to update.",
+      "CreatePassword": "Create New Password"
+    },
+    "ForgotPassword": {
+      "Title": "Forgot Password?",
+      "SubTitle": "Enter your registered email or phone number to retrieve your password.",
+      "ButtonText": "Send Reset Link",
+      "RemainderText": "Remember your password?"
+    },
+    "ForgotPassCode": {
+      "Title": "Forgot Passcode?",
+      "SubTitle": "Enter your registered email or phone number to retrieve your passcode.",
+      "ButtonText": "Send Reset Link",
+      "RemainderText": "Remember your passcode?"
+    },
+    "ChangeUsername": {
+      "Title": "Change Username",
+      "SubTitle": "Ensure your account stays secure with a new username.",
+      "CurrentUsername": "Current Username",
+      "CurrentUsernamePlaceHolder": "Enter your current username",
+      "NewUsername": "New Username",
+      "NewUsernamePlaceHolder": "Enter your new username",
+      "ConfirmUsername": "Confirm Username",
+      "ConfirmUsernamePlaceHolder": "Enter your confirm username",
+      "ErrorMessage": "Username do not match"
+    },
+    "ChangePassword": {
+      "Title": "Change Password",
+      "SubTitle": "Ensure your account stays secure with a new password.",
+      "CurrentPassword": "Current Password",
+      "CurrentPasswordPlaceHolder": "Enter your current password",
+      "NewPassword": "New Password",
+      "NewPasswordPlaceHolder": "Enter your new password",
+      "ConfirmPassword": "Confirm Password",
+      "ConfirmPasswordPlaceHolder": "Enter your confirm password",
+      "NewPasswordError": "Use at least 8 characters, including numbers and symbols.",
+      "ConfirmPasswordError": "Password do not match"
+    },
+    "VerifyCurrentPasscode": {
+      "Title": "Verify Current Passcode",
+      "SubTitle": "Enter Current Passcode",
+      "CurrentPasscode": "Current Passcode",
+      "Next": "Next"
+    },
+    "NewPasscode": {
+      "Title": "Set New Passcode",
+      "SubTitle": "Enter New Passcode",
+      "NewPasscode": "New Passcode",
+      "ConfirmPasscode": "Confirm Passcode"
+    },
+    "ConfirmPasscode": {
+      "EnterTitle": "Enter PIN Code",
+      "Success": "Passcode verified successfully!",
+      "Error": "Passcode does not match. Please try again."
+    },
+    "CreatePasscode": {
+      "Title": "Create PIN Code",
+      "SubTitle": "Enter a secure PIN",
+      "ConfirmPasscode": "Confirm PIN Code",
+      "ReConfirmPasscode": "Re-enter your PIN to confirm",
+      "WrongPasscode": "Wrong PIN",
+      "Success": "PIN set successfully!"
+    },
+    "Registration": {
+      "Title": "Personal Info",
+      "Tellus": "Tell us about you",
+      "FirstName": "First Name",
+      "LastName": "Last Name",
+      "PhoneNumber": "Phone Number"
+    },
+    "Home": {
+      "Home": "Home",
+      "Calls": "Calls",
+      "Search": "Search",
+      "Explore": "Explore",
+      "Menu": "Menu",
+      "Connect": "Connect",
+      "QRCodeSave": "Tap to save QR code in your phone",
+      "ExternalProfiles": "Explore new profiles",
+      "MakeInactive": "Make Inactive",
+      "UpdateProfile": "Update Profile",
+      "Delete": "Delete",
+      "Cancel": "Cancel",
+      "AntroProfiles": "Antro Profiles",
+      "CreateAnotherProfile": "Create new Profile",
+      "Confirmation": "Confirmation",
+      "DeleteDescription": "Are you sure you want to delete your Active Profile?",
+      "DeleteEmptyDescription": "Please create profiles for Delete.",
+      "PendingVerification": "Your Profile Verification is in Progress!!!",
+      "ProfileInComplete": "Your Profile is not complete, Please complete your profile.",
+      "Skip": "Skip",
+      "SocialReach": "Your social reach",
+      "CompleteProfile": "Provide the below details to complete your profile.",
+      "Submit": "Submit",
+      "YourProfiles": "Your Profiles",
+      "Default": "(default)"
+    },
+    "ChatDetail": {
+      "Audio": "Audio"
+    },
+    "GroupInfo": {
+      "Group": "Group",
+      "Members": "members",
+      "GroupName": "Enter group name",
+      "Ok": "Ok"
+    },
+    "SideMenu": {
+      "MyProfiles": "My Profiles",
+      "ProfileLabel": "Manage Your Profiles",
+      "AddressBook": "Address Book",
+      "AddressLabel": "Keep Your Contacts organised",
+      "SavedProfiles": "Saved Profiles",
+      "SavedLabel": "Access Your Bookmarked Profiles",
+      "Settings": "Settings",
+      "SettingsLabel": "Customize Your App Preferences",
+      "PrivacyPolicy": "Privacy Policy",
+      "PrivacyLabel": "Learn About Our Privacy Policies",
+      "TermsConditions": "Terms & Conditions",
+      "TermsLabel": "Check Our Terms & Conditions",
+      "Logout": "Log Out",
+      "LogoutLabel": "Sign Out Safely",
+      "Meeting": "Meeting",
+      "Menu": "Menu",
+      "Account": "Account",
+      "General": "General",
+      "Yes": "Yes",
+      "LogoutDescription": "Are you sure you want to logout?",
+      "No": "No",
+      "AccountManage": "Manage Account",
+      "AccountManageLabel": "Customize your account",
+      "DeleteAccount": "Delete Account",
+      "DeleteProfile": "Delete Profile",
+      "DeleteAccountLable": "Delete your Account",
+      "DeleteProfileLabel": "Delete your Active Profile",
+      "DeleteConfirmation": "Confirm account deletion",
+      "DeleteAccountMessage": "Are you sure you want to delete your account? This action cannot be undone and will permanently remove all your data.",
+      "agreeToTermsAndConditions": "I understand and agree to terms and conditions related to account details.",
+      "DeletionScheduled": "Account deletion scheduled",
+      "ScheduledDescription": "Your account has been scheduled for deletion and will permanently removed in 24 hours.",
+      "UserDocuments": "Documents",
+      "UserDocumentLabel": "Access Your Documents",
+      "Biometric": "Biometric",
+      "Passcode": "Passcode",
+      "UpdatePasscode": "Update Passcode",
+      "Password": "Create Password",
+      "UpdatePassword": "UpdatePassword",
+      "CreatedPasscode": "Passcode already created.",
+      "NotCreatedPasscode": "Passcode not set.",
+      "CreatePassword": "Password already created.",
+      "NotCreatedPassword": "Password not set.",
+      "SecurePassword": "Secure Password",
+      "UpdateUsername": "Update Username",
+      "ChangeUsernameDesciption": "Change Username",
+      "ResetUsername": "Reset Username",
+      "ResetUsernameDesciption": "Reset Username",
+      "LanguagePreference": "Language Preference",
+      "LanguagePreferenceLabel": "Set Your Prefered Language",
+      "FieldPrivacy": "Field Privacy",
+      "FieldPrivacyLabel": "Control what's visible to others"
+    },
+    "FieldPrivacy": {
+      "ActiveProfile": "Active Profile",
+      "FieldHide": "Fields to hide",
+      "PrivateField": "Fields to set as private",
+      "AddFields": "Add Fields",
+      "AddHideFields": "Add fields to hide",
+      "AddPrivateFields": "Add fields to private",
+      "ClearAll": "Clear All",
+      "Name": "Name",
+      "Alias": "Alias",
+      "PhoneNumber": "Phone Number",
+      "EmailId": "Email ID",
+      "Designation": "Designation",
+      "Department": "Department",
+      "SubDepartment": "Sub-department",
+      "HideInfoMessage": "These fields will be completely hidden from everyone,including your connections.Only you can see them.",
+      "PrivateInfoMessage": "These fileds will be visble only to your connected users.Others won't be able to see them until they connect with you.",
+      "SaveAndApply": "Save & Apply"
+    },
+    "Footer": {
+      "bottomTabList": ["Home", "Search", "Explore", "Messages", "Menu"]
+    },
+    "chats": {
+      "NoAnnouncements": "No new announcements yet.",
+      "NoEvents": "No events to show at the moment.",
+      "NoChats": "No messages yet.",
+      "Search": "Search ...",
+      "Chats": "Chats",
+      "Events": "Events",
+      "Announcement": "Announcement"
+    },
+    "ToastMessage": {
+      "ProfileSaveSuccess": "Profile Saved Successfully.",
+      "ProfileUnsave": "Profile removed from Saved List.",
+      "DeleteProfile": "Profile deleted successfully"
+    },
+    "ViewProfile": {
+      "ViewProfile": "View Profile",
+      "About": "About",
+      "Likes": "Likes",
+      "Comments": "Comments",
+      "Reply": "Reply",
+      "AddComment": "Add a Comment",
+      "Post": "Post",
+      "Address": "Address",
+      "Website": "Website",
+      "Location": "Location",
+      "City": "City",
+      "Country": "Country",
+      "Postal": "Postal Code",
+      "Designation": "Designation",
+      "Department": "Department",
+      "SubDepartment": "Sub-Department",
+      "NoComments": "No Comments!",
+      "ComingSoon": "Coming Soon",
+      "SendRequest": "Send Request",
+      "VerficationRequestLabel": "Are you sure you want to send a verification request to",
+      "RequestSent": "Request Sent",
+      "Approved": "Approved",
+      "DeleteComment": "Delete this comment?",
+      "DeleteCommentLabel": "Are you sure you want to delete this comment? This action cannot be undone."
+    },
+    "QRscreen": {
+      "ScanLabel": "Scan this profile and get connected!",
+      "AlignCamera": "Align QR code\nto scan profile.",
+      "PoweredBy": "Powered by Antro"
+    },
+    "ManageAccount": {
+      "ManageAccount": "Manage Your Account",
+      "UserAccount": "User Account",
+      "UserAccountLabel": "Access your Main Account"
+    },
+    "AdditionalDetails": {
+      "Title": "Additional Details",
+      "UserId": "Create User Id*",
+      "Verify": "Verify",
+      "Verified_PHONE_MSG": "Verified your Phone number Details.",
+      "Verified_EMAIL_MSG": "Verified your Email address Details",
+      "SendOTP": "Verify OTP",
+      "InvalidOTP": "Invalid OTP!!!",
+      "Verified": "Verified",
+      "Available": "Available",
+      "OTPMobile": "Enter the OTP",
+      "OTPEmail": "Enter the OTP sent to your Email",
+      "ReceivedCode": "Didn’t receive the OTP?",
+      "Resend": "Resend",
+      "Continue": "Continue",
+      "OTPTitle": "OTP Verification",
+      "OTPLabels": "Please enter the 4-Digit Verification Code sent to your ",
+      "Update": "Update"
+    },
+    "AccountDetails": {
+      "AccountDetails": "Update Account",
+      "FullName": "Full Name"
+    },
+    "MyProfiles": {
+      "MyProfileLabel": "Profiles",
+      "Title": "Want to create more profile?",
+      "SubTitle": "Let’s increase your social reach",
+      "ButtonTitle": "Create New Profile"
+    },
+    "AddressBook": {
+      "AddressBook": "Address Book",
+      "EmptyBook": "No Profiles in Address book!",
+      "RemoveProfile": "Are you sure, you want to remove",
+      "RemoveLabel": "from your Address book?"
+    },
+    "Settings": {
+      "ScreenName": "Settings",
+      "ResetPassword": "Reset Password",
+      "SecureResetPassword": "Protect Your Account",
+      "Logout": "Logout",
+      "Submit": "Submit",
+      "Cancel": "Cancel",
+      "EnterPassword": "Enter Password",
+      "Login": "Log in with",
+      "UpdatePassword": "Update Password",
+      "UpdatePasswordSecurely": "Update Password securly",
+      "ResetPasswordSecurely": "Reset Password securly"
+    },
+    "SimilarProfiles": {
+      "ScreenName": "Similar Profiles",
+      "EmptyProfiles": "Start by Searching a Profile",
+      "NotFound": "Results Not found",
+      "NoResultsDescription": "We couldn't find any matches. Please try again.",
+      "Global": "Global",
+      "Designation": "Designation"
+    },
+    "Documents": {
+      "ScreenName": "Your Documents",
+      "Screen2": "Upload Document",
+      "Upload": "Upload your Document",
+      "Add": "Add+",
+      "AddLabel": "Select from options",
+      "SelectCategory": "Select file category*",
+      "Filename": "Enter File name*",
+      "FilenamePlaceholder": "Enter File name",
+      "SelectFile": "Select File to upload",
+      "NoDocuments": "You don't have any documents to show!!!",
+      "File_name": "File Name"
+    },
+    "Permissions": {
+      "Granted": "File read and write permissions granted",
+      "Denied": "File permission denied. Please enable it from settings.",
+      "Error": "Error requesting file permissions:",
+      "ErrorRequesting": "An error occurred while requesting file permissions.",
+      "IoSError": "Error checking iOS file permissions:",
+      "IOSErrorRequesting": "An error occurred while checking iOS permissions."
+    },
+    "Offline": {
+      "Offline": "No Internet connection",
+      "Label": "Please Check your Internet connection and Try again!",
+      "Retry": "Retry"
+    },
+
+    "Notification": {
+      "Notification": "Notifications",
+      "MarkAllRead": "Mark all as Read",
+      "NoNotifications": "No notifications yet.",
+      "NoPendingRequests": "No pending requests.",
+      "RequestVerification": " has requested identity verification from ",
+      "Accept": "Accept",
+      "Decline": "Decline",
+      "DeclineWarn": "Are You Sure You Want to Decline?",
+      "DeclineMessageRequest": "Declining this request will notify ",
+      "DeclineMessageRequestWarn": " and they won't be able to verify your identity.",
+      "DeclineRequest": "Decline Request",
+      "ConfirmIdentity": "Confirm Identity Verification",
+      "ConfirmIdentityLabel": "You are about to approve the identity request from ",
+      "ProceedWithIdentityIOS": "Please proceed with faceId verification to complete the process.",
+      "ProceedWithIdentity": "Please proceed with biometric verification to complete the process.",
+      "ProceedToVerify": "Proceed to verify",
+      "VerificationApproved": "Verification Approved!",
+      "VerificationApprovedDescription": "You have successfully granted",
+      "ViewProfile": "to view your profile.",
+      "SendRequest": " Would you like to send them a request?",
+      "YesSend": "Yes, Send",
+      "PendingRequests": "Pending",
+      "General": "General",
+      "RequestSent": "Verification Request Sent!",
+      "RequestSentSuccess": "Your request has been successfully sent.",
+      "To": "to",
+      "ProfileRequestTitle": "Profile Verification Request",
+      "ProfileRequestMessage": "Someone has requested to verify your identity. Would you like to accept or decline this request?",
+      "RequestAccepted": "Request accepted successfully",
+      "RequestDeclined": "Request declined successfully"
+    },
+    "PendingVerification": {
+      "Title": "Pending Verification",
+      "Subtitle": "Your profile verification has been started! Please wait around half hour to one hour for verification process to be completed!",
+      "ButtonTitle": "Do Fresh Start",
+      "OR": "OR",
+      "Attention": "Attention!!!",
+      "FailedLabel": "Your Details are not found as old user, please proceed for filling new user details."
+    },
+
+    "IntroScreen": {
+      "Title": "Discover Antro Profiles",
+      "SubTitle": "Your personal assistant to find antro profiles",
+      "GetStarted": "Get Started"
+    },
+
+    "Privacy": {
+      "ScreenName": "Privacy Policy"
+    },
+
+    "ProfileDetails": {
+      "ScreenName": "Profile Details"
+    },
+    "JailBreak": {
+      "Error": "ERROR!!!",
+      "Subtitle": "Your Device is Jail broken!",
+      "Description": "This app is not supported in Jail broken devices."
+    },
+    "StyleProfile": {
+      "StyleProfile": "Style your profile",
+      "SelectTemplate": "Select your template",
+      "Finish": "Finish"
+    },
+
+    "ShareProfile": {
+      "ShareText": "Sharing Personal Profile",
+      "QRCodeSave": "Tap to save QR code in your phone"
+    },
+    "SavedProfiles": {
+      "NoProfiles": "No Saved Profiles",
+      "SavedProfiles": "Saved Profiles",
+      "RemoveProfile": "Are you sure, you want to unsave",
+      "RemoveLabel": "from your Saved profiles list?"
+    },
+    "CreateProfile": {
+      "ProfileInfo": "Profile info",
+      "ChooseInterest": "Choose your interests.",
+      "AddPhoto": "Add your photo",
+      "ProfileType": "Profile type",
+      "NameOnCard": "Name (minimum 3 letters)",
+      "EmailAddress": "Enter your Email",
+      "PhoneNumber": "Enter your Phone number",
+      "AboutMe": "About me",
+      "Next": "Next",
+      "Continue": "Continue",
+      "CreateProfile": "Create Profile",
+      "EditProfile": "Update Profile",
+      "GetLocation": "Get Location",
+      "UserName": "User name",
+      "AliasName": "Alias name",
+      "AliasNameRequired": "Alias name*",
+      "Location": "Location",
+      "NameLabel": "Name",
+      "NameLabelRequired": "Name*",
+      "EmailLabel": "Email",
+      "SearchCategory": "Search category",
+      "SelectCategory": "Select Category",
+      "SelectSubCategory": "Select Subcategory",
+      "SelectProfile": "Select profile to add in address book",
+      "Validations": {
+        "ProfilePic": "Please select profile image",
+        "Profile": "Please Enter select profile Type",
+        "NameCard": "Please Enter your Name on card",
+        "Email": "Please Enter your Email address",
+        "Phone": "Please Enter your Phone number",
+        "AboutMe": "Please Enter About me details",
+        "FirstNames": "Please Enter your First Name",
+        "LastNames": "Please Enter your Last Name"
+      },
+      "FirstName": "Enter your First Name",
+      "LastName": "Enter your Last Name",
+      "DOB": "Date of Birth",
+      "PersonalInformation": "Personal Information",
+      "ImageUploadError": "Image upload Failed!!",
+      "Name": "Enter your Name",
+      "EmailAvailable": "Email not Available!",
+      "PhoneAvailable": "Phone not Available!",
+      "ImageOptions": {
+        "SelectOption": "Select from options",
+        "Camera": "Camera",
+        "Gallery": "Gallery",
+        "Remove": "Remove"
+      },
+      "imageErrors": "\u2B22 The displayed image appears to be broken or incomplete.\n\u2B22 The provided image did not pass verification against the stored profile image.\n\u2B22 The submitted image does not match the expected profile image \n\u2B22 Ensure the submitted image is of high quality and clearly visible.\n\u2B22 Verify that the image meets the required dimensions."
+    },
+    "UserDetails": {
+      "UserName": "Username",
+      "FullName": "FullName"
+    },
+    "CreateBusiness": {
+      "BusinessInfo": "Business info",
+      "ChooseInterest": "Choose your interests.",
+      "JobTitle": "Designation",
+      "Company": "Company",
+      "SelectService": "Select service",
+      "Website": "Website",
+      "WebsiteLabel": "only Website name",
+      "Address": "Address",
+      "City": "City",
+      "Country": "Country",
+      "ZIP": "ZIP/Postcode",
+      "Next": "Next",
+      "Continue": "Continue",
+      "Validations": {
+        "JobTitle": "Please Enter Job title",
+        "Company": "Please Enter Company name",
+        "Services": "Please Select Services",
+        "Website": "Please Enter Website",
+        "Address": "Please Enter Address",
+        "City": "Please Enter City",
+        "Country": "Please Select County",
+        "PostalCode": "Please Enter ZIP code"
+      }
+    },
+
+    "Camera": {
+      "PreviewVideo": "Tap to preview your video",
+      "RecordingLabel": "Recording your video, please be straight!!!",
+      "NoAccessCamera": "No access to Camera!",
+      "NoAccessRecording": "No access to Recording!",
+      "FollowInstructions": "Please follow Below Instructions:",
+      "Photo": "PHOTO",
+      "Video": "VIDEO",
+      "Unauthorized": "Unauthorized Login Attempt",
+      "FaceVerificationFailed": "Face verification failed due to identity mismatch. The scanned face does not match the registered user's identity.",
+      "TryAgain": "Try Again",
+      "FaceNotCentered": "Please center your face in the frame before capturing.",
+      "Retake": "Retake",
+      "Capture": "Capture",
+      "ZoomOptions": {
+        "PointFive": ".5",
+        "One": "1",
+        "Three": "3"
+      },
+      "errorMessages": [
+        "Face alignment appears off. Please ensure your face is positioned straight.",
+        "Warning: Face may not be clearly visible. Adjust camera positioning if needed.",
+        "Face might be shaken or image might be blurred."
+      ],
+      "loadingMessages": [
+        "Processing your image...",
+        "Please wait a moment...",
+        "Almost there, thank you!",
+        "Hang tight, it's coming soon...",
+        "Just a bit longer...",
+        "We're wrapping it up...",
+        "Almost done, hang tight!"
+      ],
+      "ScanReceiptHeaderText": "Record Video",
+      "ScanQRCode": "Scan QR Code",
+      "ErrorReasons": "Your Verification is failed due to below reasons:",
+      "ReSumbit": "Re-Submit",
+      "PermissionLabel": "Checking Camera Permission!\nPlease be Patient",
+      "Verify": "Verify your Identity",
+      "PositionFace": "Position your face straight in the circle below"
+    },
+    "AuthenticCaller": {
+      "NoContacts": "No contacts available",
+      "NoResults": "No results found for \"{{searchQuery}}\"",
+      "CheckSpelling": "Check the spelling or try a new search",
+      "NoCallLogs": "No recent call logs available"
+    },
+    "AddContact": {
+      "Save": "Save"
+    },
+    "ProfileLikes": {
+      "ProfileLikes": "Likes"
+    }
+  }
+}

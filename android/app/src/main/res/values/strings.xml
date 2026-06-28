@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Antro</string>
+    <string name="CodePushDeploymentKey" moduleConfig="true">UL3dQaZhTUpo4HgZ0keYHMwrsVqpk0ZHeps3T</string>
+    <string name="appCenterCrashes_whenToSendCrashes" moduleConfig="true" translatable="false">DO_NOT_ASK_JAVASCRIPT</string>
+    <string name="appCenterAnalytics_whenToEnableAnalytics" moduleConfig="true" translatable="false">ALWAYS_SEND</string>
+    <string name="google_api_key">AIzaSyAGCYHOXngMDDG1qpydSg5jORe8DaOWg1w</string>
+    <string name="host_name">https://antro.page.link/</string>
+    <string name="permission_contacts">Allow access to your contacts?</string>
+</resources>

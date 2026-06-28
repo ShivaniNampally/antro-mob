@@ -1,0 +1,16 @@
+rootProject.name = 'Antro'
+
+apply from: file("../node_modules/@react-native-community/cli-platform-android/native_modules.gradle")
+includeBuild('../node_modules/@react-native/gradle-plugin')
+
+include ':react-native-exit-app', ':app'
+project(':react-native-exit-app').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-exit-app/android')
+
+include ':react-native-splash-screen'
+project(':react-native-splash-screen').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-splash-screen/android')
+
+applyNativeModulesSettingsGradle(settings)
+apply from: new File(["node", "--print", "require.resolve('expo/package.json')"].execute(null, rootDir).text.trim(), "../scripts/autolinking.gradle");
+useExpoModules()
+include ':expo-modules-core'
+include ':app'
